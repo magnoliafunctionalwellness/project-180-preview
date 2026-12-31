@@ -62,7 +62,7 @@
    "provider": {
     "@id": "https://www.magnoliafunctionalwellness.com/#clinic"
    },
-   "description": "The monthly rate stays the same while a member remains on the same plan, including covered dose changes. Care at the Southlake clinic includes monthly visits and body composition scans, scheduled labs, and maintenance planning. Medication is prescribed when medically appropriate. Compounded medications are not FDA-approved.",
+   "description": "The monthly rate stays the same while a member remains on the same plan, including covered dose changes. Care at the Southlake clinic includes monthly visits and body composition scans, scheduled labs, and maintenance planning. Both plans also include Olina Premium, one full-body red light session each month, and a monthly Lipo-B injection when clinically appropriate. Medication is prescribed when medically appropriate. Compounded medications are not FDA-approved.",
    "offers": [
     {
      "@type": "Offer",
@@ -199,7 +199,7 @@
      "name": "How much does Project 180 cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Project 180 is $249 a month with compounded semaglutide or $349 a month with compounded tirzepatide. Both include your prescribed medication, monthly in-person visits and body composition scans, baseline and six-month labs, side-effect support, Olina Premium, a monthly red light session, Lipo-B where appropriate, and maintenance planning."
+      "text": "Project 180 at Magnolia Functional Wellness in Southlake costs $249 a month for compounded semaglutide or $349 a month for compounded tirzepatide. Your price stays the same as your dose changes on the same plan.Both plans include your prescribed medication, monthly in-person visits and body composition scans, baseline and six-month labs, side-effect support, maintenance planning, Olina Premium, one full-body red light session each month, and a monthly Lipo-B injection when clinically appropriate.Medication is prescribed only when medically appropriate. Compounded medications are not FDA-approved."
      }
     },
     {
@@ -287,7 +287,7 @@
      "name": "Where are you, and is this an online program?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Project 180 is in person at 2111 Kirkwood Blvd, Suite 110, Southlake, TX 76092. Patients come from Southlake, Grapevine, Colleyville, Keller, Westlake, Trophy Club, Flower Mound, and across Dallas-Fort Worth."
+      "text": "Project 180 is in person at 2111 Kirkwood Blvd, Suite 110, Southlake, TX 76092. Patients come from Southlake, Grapevine, Colleyville, Keller, Westlake, Trophy Club, Flower Mound, and across Dallas-Fort Worth. Traveling from Dallas?"
      }
     }
    ]
@@ -319,7 +319,7 @@ html{scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 #p180 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 28px;background:var(--gold);color:var(--black);font-weight:700;font-size:17px;line-height:1.2;text-decoration:none;border-radius:4px;text-align:center;transition:background .2s}
 #p180 .btn:hover{background:var(--gold-lt)}
 #p180 .hero{padding:0}
-#p180 .hero .grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);max-width:1440px;margin:0 auto;min-height:min(780px,calc(100vh - 111px))}
+#p180 .hero .grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);max-width:1440px;margin:0 auto;min-height:min(780px,calc(100vh - 111px),55vw)}
 #p180 .hero .copy{padding:clamp(24px,2.6vw,40px) clamp(20px,4.5vw,72px);padding-left:max(20px,calc((100vw - 1240px)/2 + 20px));display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 @media(min-width:1440px){#p180 .hero .copy{padding-left:120px}
 }
@@ -338,8 +338,25 @@ html{scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 #p180 .disc{font-size:14px;line-height:1.5;color:#d6d0c2;margin-top:10px;max-width:60ch}
 #p180 .light .disc{color:var(--mute-l)}
 #p180 .hero .pic{position:relative;overflow:hidden}
-#p180 .hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 70%}
-#p180 .call{width:100%;max-width:520px;margin-top:16px;border:1px solid var(--gold);border-radius:4px;padding:15px 18px 7px}
+#p180 .hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+#p180 .callrow{padding-block:22px 26px}
+#p180 .slim{display:none}
+#p180 .sub.sw{margin-top:4px}
+#p180 .sub.sw a{white-space:normal}
+#p180 .para b{font-weight:600;color:var(--ivory,#fff)}
+@media(min-width:900px){#p180 .call{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 32px;align-items:center}
+#p180 .call .go{flex-direction:column}
+}
+@media(min-width:900px) and (max-width:1199px){#p180 .hero .pic{align-self:center;aspect-ratio:5/6}
+}
+@media(min-width:900px) and (max-height:800px){#p180 .hero .copy{padding-block:18px}
+#p180 .hero .eyebrow{margin-bottom:8px}
+#p180 .hero .para{margin-top:12px}
+#p180 .hero .prices{margin:12px 0 12px}
+#p180 .hero .prices div{padding:8px 0}
+#p180 .hero .prices div+div{padding-left:22px}
+}
+#p180 .call{width:100%;border:1px solid var(--gold);border-radius:4px;padding:15px 18px 7px}
 #p180 .call h2{font-size:21px;color:var(--gold-lt)}
 #p180 .call p{font-size:15.5px;line-height:1.5;margin-top:5px}
 #p180 .call .go{display:flex;flex-wrap:wrap;gap:0 22px;font-size:15px}
@@ -394,9 +411,24 @@ html{scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 #p180 .fine{font-size:14px;line-height:1.5;color:var(--mute-d);margin-top:12px}
 #p180 .light .fine{color:var(--mute-l)}
 #p180 .scan .txt>*+*{margin-top:18px}
-#p180 .app{margin:32px 0 0;display:grid;grid-template-columns:220px 1fr;gap:22px;align-items:center}
-#p180 .app img{border-radius:8px;border:1px solid var(--line-d)}
-#p180 .app figcaption{color:var(--mute-d);font-size:16px}
+#p180 .olina .split{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);align-items:center}
+#p180 .olina .txt>*+*{margin-top:18px}
+#p180 .olina .txt h2{font-size:clamp(30px,2.9vw,42px)}
+#p180 .olina .tag{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.09em;font-weight:600;color:var(--gold-lt)}
+#p180 .olina .tag img{width:46px;height:46px;border-radius:11px;flex:none}
+#p180 .olina .txt .big{font-size:20px;line-height:1.5}
+#p180 .olina .txt .soft{color:var(--mute-d)}
+#p180 .screens{display:grid;grid-template-columns:repeat(2,minmax(0,330px));gap:28px;justify-content:end;align-items:end}
+#p180 .screens img{width:100%;border:1px solid var(--line-d);border-radius:22px}
+#p180 .screens figcaption{grid-column:1/-1;font-size:14px;color:var(--mute-d);margin-top:-14px}
+#p180 .also{padding-block:clamp(36px,4vw,56px)}
+#p180 .also .wrap{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+#p180 .also .wrap>img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px}
+#p180 .also h2{font-size:clamp(25px,2.3vw,32px);margin-bottom:20px}
+#p180 .also .pair{display:grid;grid-template-columns:1fr 1fr;gap:20px clamp(24px,3vw,44px)}
+#p180 .also h3{font-size:20px;margin-bottom:6px}
+#p180 .also .pair p{color:var(--mute-d);font-size:16px;line-height:1.55}
+#p180 .also .fee{margin-top:20px;font-weight:600;color:var(--gold-lt)}
 #p180 .two{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--ink);margin:32px 0 30px}
 #p180 .two div{padding:24px 0}
 #p180 .two div+div{padding-left:clamp(18px,4vw,56px);border-left:1px solid var(--line-l)}
@@ -452,10 +484,18 @@ html{scroll-padding-bottom:90px;scroll-padding-top:88px}
 #p180 .sub{margin-top:8px;font-size:14px}
 #p180 .sub i{margin:0 2px}
 #p180 .disc{margin-top:6px}
-#p180 .split,#p180 .faq .split,#p180 .stall .split{grid-template-columns:1fr}
+#p180 .split,#p180 .faq .split,#p180 .stall .split,#p180 .olina .split{grid-template-columns:1fr}
+#p180 .olina .tag{font-size:12px;letter-spacing:.05em}
+#p180 .olina .txt .big{font-size:18px}
+#p180 .screens{grid-template-columns:minmax(0,300px);justify-content:center}
+#p180 .screens .two2{display:none}
+#p180 .screens figcaption{text-align:center}
 #p180 .trust ul{grid-template-columns:repeat(3,minmax(0,1fr))}
 #p180 .stall img{aspect-ratio:4/3;object-position:50% 14%}
-#p180 .call{max-width:none;margin-top:14px;padding:13px 16px 5px}
+#p180 .slim{display:block}
+#p180 .incl{margin-top:10px;font-size:15px;text-wrap:balance}
+#p180 .callrow{padding-block:0 28px}
+#p180 .call{padding:13px 16px 5px}
 #p180 .time{grid-template-columns:1fr;border-left:1px solid var(--gold);margin-left:5px}
 #p180 .time li{border:0;padding:0 0 24px 24px}
 #p180 .time li::before{left:-6px;top:9px}
@@ -464,6 +504,16 @@ html{scroll-padding-bottom:90px;scroll-padding-top:88px}
 }
 @media(min-width:641px) and (max-width:899px){#p180 .stall .split{grid-template-columns:1.25fr .75fr}
 #p180 .stall img{aspect-ratio:3/4.4;object-position:50% 22%}
+}
+@media(min-width:641px) and (max-width:899px){#p180 .olina .split{grid-template-columns:1.2fr .8fr}
+#p180 .also .wrap{grid-template-columns:.7fr 1fr;align-items:start}
+#p180 .also .pair{grid-template-columns:1fr}
+}
+@media(max-width:640px){#p180 .olina .split{gap:26px}
+#p180 .olina .txt>*+*{margin-top:14px}
+#p180 .olina .txt h2{font-size:28px}
+#p180 .also .wrap{grid-template-columns:1fr}
+#p180 .also .wrap>img{aspect-ratio:16/9}
 }
 @media(max-width:767px){html{scroll-padding-top:118px}
 }
@@ -475,7 +525,7 @@ html{scroll-padding-bottom:90px;scroll-padding-top:88px}
 #p180 .trust ul{grid-template-columns:1fr 1fr;gap:16px 14px}
 #p180 .trust li{align-items:flex-start}
 #p180 .inc{columns:1}
-#p180 .app{grid-template-columns:130px 1fr;gap:16px}
+#p180 .also .pair{grid-template-columns:1fr}
 #p180 .scan table{font-size:16px}
 }
 @media(max-width:425px){#p180 .sub i{display:none}
@@ -771,9 +821,9 @@ margin: 0rem !important;
   opacity: 1 !important;
 }
 
-</style></div></div><section class="banner10_component"><div class="padding-global"><div class="banner10_content-wrapper"><div class="banner10_content"><a href="tel:817-329-0102" class="w-inline-block"><div>817-329-0102</div></a><a href="https://www.optimantra.com/optimus/patient/patientaccess/modalities?pid=YUtwSGFMZzU3S1F0eDFvUlp5V0pYdz09&amp;lid=cno4NjQ4SGNlcGZZc3FTWWtIaE1NQT09" class="w-inline-block"><div>Book Now</div></a></div></div></div></section><div data-animation="default" class="navbar12_component w-nav" data-easing2="ease" fs-scrolldisable-element="smart-nav" data-easing="ease" data-collapse="medium" data-w-id="1daf3555-2818-208e-51a0-bd9c3e6a791a" role="banner" data-duration="400"><div class="navbar12_container"><a href="https://www.magnoliafunctionalwellness.com/" class="navbar12_logo-link w-nav-brand"><img src="img/logo-384.png" loading="eager" alt="Magnolia Functional Wellness" class="navbar22_logo"/></a><nav role="navigation" class="navbar12_menu is-page-height-tablet w-nav-menu"><div class="navbar22_link-wrapper"><a href="https://www.magnoliafunctionalwellness.com/" class="navbar-link w-inline-block"><div>Home</div></a><a href="https://www.magnoliafunctionalwellness.com/about-us" class="navbar-link w-inline-block"><div>About</div></a><div data-delay="2000" data-hover="true" data-w-id="1daf3555-2818-208e-51a0-bd9c3e6a7926" class="navbar22_menu-dropdown w-dropdown"><div class="navbar22_dropdwn-toggle w-dropdown-toggle"><div class="text-block-2">Treatments</div><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+</style></div></div><section class="banner10_component"><div class="padding-global"><div class="banner10_content-wrapper"><div class="banner10_content"><a href="tel:817-329-0102" class="w-inline-block"><div>817-329-0102</div></a><a href="https://www.optimantra.com/optimus/patient/patientaccess/practsNslotsNEW?sid=blljN2RZNnM5L3FIMUNwRmQ0c3Vpdz09&amp;unCryptedSid=1535568346&amp;pid=YUtwSGFMZzU3S1F0eDFvUlp5V0pYdz09&amp;lid=cno4NjQ4SGNlcGZZc3FTWWtIaE1NQT09&amp;addOnSids=" class="w-inline-block"><div>Book Now</div></a></div></div></div></section><div data-animation="default" class="navbar12_component w-nav" data-easing2="ease" fs-scrolldisable-element="smart-nav" data-easing="ease" data-collapse="medium" data-w-id="1daf3555-2818-208e-51a0-bd9c3e6a791a" role="banner" data-duration="400"><div class="navbar12_container"><a href="https://www.magnoliafunctionalwellness.com/" class="navbar12_logo-link w-nav-brand"><img src="img/logo-384.png" loading="eager" alt="Magnolia Functional Wellness" class="navbar22_logo"/></a><nav role="navigation" class="navbar12_menu is-page-height-tablet w-nav-menu"><div class="navbar22_link-wrapper"><a href="https://www.magnoliafunctionalwellness.com/" class="navbar-link w-inline-block"><div>Home</div></a><a href="https://www.magnoliafunctionalwellness.com/about-us" class="navbar-link w-inline-block"><div>About</div></a><div data-delay="2000" data-hover="true" data-w-id="1daf3555-2818-208e-51a0-bd9c3e6a7926" class="navbar22_menu-dropdown w-dropdown"><div class="navbar22_dropdwn-toggle w-dropdown-toggle"><div class="text-block-2">Treatments</div><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
-</svg></div></div><nav class="navbar22_dropdown-list w-dropdown-list"><div class="mega-grid-nav"><div class="column-wrap"><div class="big-nav-heading">Weight Loss</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/medical-weight-loss-southlake-tx" class="navbar22_link w-inline-block"><div>Medical Weight Loss</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/semaglutide" class="navbar22_link w-inline-block"><div>Semaglutide</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/tirzepatide" class="navbar22_link w-inline-block"><div>Tirzepatide</div></a></div></div></div></div><div class="column-wrap"><div class="big-nav-heading">Hormone Optimization</div><div class="service-wrap"><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/testosterone-replacement-therapy-trt" class="navbar22_link w-inline-block"><div>Testosterone Replacement Therapy (TRT)</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/womens-hormone-replacement-therapy-southlake" class="navbar22_link w-inline-block"><div>Women&#x27;s Hormone Replacement Therapy</div></a></div></div></div></div></div><div class="column-wrap"><div class="big-nav-heading">Regenerative Medicine</div><div class="service-wrap"><div class="smaller-service-heading">Sexual health</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/the-p-shot-southlake-tx" class="navbar22_link w-inline-block"><div>The P-Shot</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/oxytocin" class="navbar22_link w-inline-block"><div>Oxytocin</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/sildenafil-viagra-tadalafil-cialis-southlake-tx" class="navbar22_link w-inline-block"><div>Sildenafil &amp; Tadalafil </div></a></div></div></div></div><div class="service-wrap"><div class="smaller-service-heading">hair restoration</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/prp-hair-restoration-southlake-tx" class="navbar22_link w-inline-block"><div>PRP Hair Restoration</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/keralase-laser-hair" class="navbar22_link w-inline-block"><div>Keralase Laser Hair Restoration</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/hydrafacial-keravive" class="navbar22_link w-inline-block"><div>Hydrafacial Keravive</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/hair-loss-medications-southlake-tx" class="navbar22_link w-inline-block"><div>Hair Loss Medications</div></a></div></div></div></div><div class="service-wrap"><div class="smaller-service-heading">Regenerative Therapies</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/softwave-shockwave-therapy" class="navbar22_link w-inline-block"><div>Softwave Shockwave Therapy</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/orthobiologics-in-southlake-tx" class="navbar22_link w-inline-block"><div>Orthobiologics</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/prp-injections-southlake-tx" class="navbar22_link w-inline-block"><div>PRP Injections</div></a></div></div></div></div></div><div class="column-wrap"><div class="big-nav-heading">Aesthetics</div><div class="service-wrap"><div class="smaller-service-heading">SKIN Treatments</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/laser-hair-removal" class="navbar22_link w-inline-block"><div>Laser Hair Removal</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/skin-resurfacing" class="navbar22_link w-inline-block"><div>Skin Resurfacing</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/microneedling" class="navbar22_link w-inline-block"><div>Microneedling</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/ipl-photofacial" class="navbar22_link w-inline-block"><div>IPL Photofacial</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/chemical-peels" class="navbar22_link w-inline-block"><div>Chemical Peels</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/acne-treatment" class="navbar22_link w-inline-block"><div>Acne Treatment</div></a></div></div></div></div><div class="service-wrap"><div class="smaller-service-heading">facials</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/glo2facial-southlake-tx" class="navbar22_link w-inline-block"><div>Glo2Facial</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/custom-facial" class="navbar22_link w-inline-block"><div>Custom Facial</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/fire-and-ice-facial" class="navbar22_link w-inline-block"><div>Fire and Ice Facial</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/hydrafacial" class="navbar22_link w-inline-block"><div>Hydrafacial</div></a></div></div></div></div><div class="service-wrap"><div class="smaller-service-heading">injectables</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/dermal-fillers" class="navbar22_link w-inline-block"><div>Dermal Fillers</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/botox" class="navbar22_link w-inline-block"><div>Botox</div></a></div></div></div></div></div><div class="column-wrap"><div class="big-nav-heading">Anti-Aging</div><div class="flex-down"><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/iv-hydration-therapy-southlake-tx" class="navbar22_link w-inline-block"><div>IV Hydration Therapy</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/peptide-therapy-southlake-tx" class="navbar22_link w-inline-block"><div>Peptide Therapy</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/iron-infusions-southlake-tx" class="navbar22_link w-inline-block"><div>IV Iron Infusions</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/longevity-medicine-and-geroprotective-medications" class="navbar22_link w-inline-block"><div>Longevity Medicine and Geroprotective Medications</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/red-light-therapy" class="navbar22_link w-inline-block"><div>Red Light Therapy</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/nad-therapy" class="navbar22_link w-inline-block"><div>NAD+ Therapy</div></a></div></div></div><div class="hide-mobile"><div>Phone: 817-329-0102</div><div>Email: hello@magnoliafunctionalwellness.com</div><div>Address: 2111 Kirkwood Blvd, Suite 110, Southlake, TX 76092</div><div class="w-layout-grid grid-socials"><a href="https://www.facebook.com/magnoliafunctionalwellness/" target="_blank" class="social-wrap w-inline-block"><img src="img/site-icon.svg" loading="lazy" alt="Facebook" class="social-size-icon"/></a><a href="https://www.instagram.com/magnoliafunctionalwellness/" target="_blank" class="social-wrap w-inline-block"><img src="img/site-IG-Icon.svg" loading="lazy" alt="Instagram" class="social-size-icon"/></a><a href="https://www.youtube.com/@MagnoliaFunctionalWellness" target="_blank" class="social-wrap w-inline-block"><img src="img/site-Youtube.svg" loading="lazy" alt="YouTube" class="social-size-icon"/></a></div></div></div></div></div></nav></div><a href="#top" aria-current="page" class="navbar-link mfw-nav-p180 w-inline-block w--current"><div>Project 180</div></a><a href="https://www.magnoliafunctionalwellness.com/blog-posts" class="navbar-link w-inline-block"><div>Blog</div></a><a href="https://www.magnoliafunctionalwellness.com/contact-us" class="navbar-link w-inline-block"><div>Contact</div></a><a href="https://www.magnoliafunctionalwellness.com/reviews" class="navbar-link w-inline-block"><div>Reviews</div></a><a href="https://www.magnoliafunctionalwellness.com/membership" class="navbar-link w-inline-block"><div>Memberships</div></a></div><div class="navbar12_menu-buttons"><a href="https://www.optimantra.com/optimus/patient/patientaccess/modalities?pid=YUtwSGFMZzU3S1F0eDFvUlp5V0pYdz09&amp;lid=cno4NjQ4SGNlcGZZc3FTWWtIaE1NQT09" target="_blank" class="button is-secondary is-alternate is-nav w-button">Book Now</a></div></nav><div class="navbar12_menu-button w-nav-button"><div class="menu-icon1"><div class="menu-icon1_line-top"></div><div class="menu-icon1_line-middle"><div class="menu-icon1_line-middle-inner"></div></div><div class="menu-icon1_line-bottom"></div></div></div></div></div>
+</svg></div></div><nav class="navbar22_dropdown-list w-dropdown-list"><div class="mega-grid-nav"><div class="column-wrap"><div class="big-nav-heading">Weight Loss</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/medical-weight-loss-southlake-tx" class="navbar22_link w-inline-block"><div>Medical Weight Loss</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/semaglutide" class="navbar22_link w-inline-block"><div>Semaglutide</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/tirzepatide" class="navbar22_link w-inline-block"><div>Tirzepatide</div></a></div></div></div></div><div class="column-wrap"><div class="big-nav-heading">Hormone Optimization</div><div class="service-wrap"><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/testosterone-replacement-therapy-trt" class="navbar22_link w-inline-block"><div>Testosterone Replacement Therapy (TRT)</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/womens-hormone-replacement-therapy-southlake" class="navbar22_link w-inline-block"><div>Women&#x27;s Hormone Replacement Therapy</div></a></div></div></div></div></div><div class="column-wrap"><div class="big-nav-heading">Regenerative Medicine</div><div class="service-wrap"><div class="smaller-service-heading">Sexual health</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/the-p-shot-southlake-tx" class="navbar22_link w-inline-block"><div>The P-Shot</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/oxytocin" class="navbar22_link w-inline-block"><div>Oxytocin</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/sildenafil-viagra-tadalafil-cialis-southlake-tx" class="navbar22_link w-inline-block"><div>Sildenafil &amp; Tadalafil </div></a></div></div></div></div><div class="service-wrap"><div class="smaller-service-heading">hair restoration</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/prp-hair-restoration-southlake-tx" class="navbar22_link w-inline-block"><div>PRP Hair Restoration</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/keralase-laser-hair" class="navbar22_link w-inline-block"><div>Keralase Laser Hair Restoration</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/hydrafacial-keravive" class="navbar22_link w-inline-block"><div>Hydrafacial Keravive</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/hair-loss-medications-southlake-tx" class="navbar22_link w-inline-block"><div>Hair Loss Medications</div></a></div></div></div></div><div class="service-wrap"><div class="smaller-service-heading">Regenerative Therapies</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/softwave-shockwave-therapy" class="navbar22_link w-inline-block"><div>Softwave Shockwave Therapy</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/orthobiologics-in-southlake-tx" class="navbar22_link w-inline-block"><div>Orthobiologics</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/prp-injections-southlake-tx" class="navbar22_link w-inline-block"><div>PRP Injections</div></a></div></div></div></div></div><div class="column-wrap"><div class="big-nav-heading">Aesthetics</div><div class="service-wrap"><div class="smaller-service-heading">SKIN Treatments</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/laser-hair-removal" class="navbar22_link w-inline-block"><div>Laser Hair Removal</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/skin-resurfacing" class="navbar22_link w-inline-block"><div>Skin Resurfacing</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/microneedling" class="navbar22_link w-inline-block"><div>Microneedling</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/ipl-photofacial" class="navbar22_link w-inline-block"><div>IPL Photofacial</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/chemical-peels" class="navbar22_link w-inline-block"><div>Chemical Peels</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/acne-treatment" class="navbar22_link w-inline-block"><div>Acne Treatment</div></a></div></div></div></div><div class="service-wrap"><div class="smaller-service-heading">facials</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/glo2facial-southlake-tx" class="navbar22_link w-inline-block"><div>Glo2Facial</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/custom-facial" class="navbar22_link w-inline-block"><div>Custom Facial</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/fire-and-ice-facial" class="navbar22_link w-inline-block"><div>Fire and Ice Facial</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/hydrafacial" class="navbar22_link w-inline-block"><div>Hydrafacial</div></a></div></div></div></div><div class="service-wrap"><div class="smaller-service-heading">injectables</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/dermal-fillers" class="navbar22_link w-inline-block"><div>Dermal Fillers</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/botox" class="navbar22_link w-inline-block"><div>Botox</div></a></div></div></div></div></div><div class="column-wrap"><div class="big-nav-heading">Anti-Aging</div><div class="flex-down"><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/iv-hydration-therapy-southlake-tx" class="navbar22_link w-inline-block"><div>IV Hydration Therapy</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/peptide-therapy-southlake-tx" class="navbar22_link w-inline-block"><div>Peptide Therapy</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/iron-infusions-southlake-tx" class="navbar22_link w-inline-block"><div>IV Iron Infusions</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/longevity-medicine-and-geroprotective-medications" class="navbar22_link w-inline-block"><div>Longevity Medicine and Geroprotective Medications</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/red-light-therapy" class="navbar22_link w-inline-block"><div>Red Light Therapy</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/nad-therapy" class="navbar22_link w-inline-block"><div>NAD+ Therapy</div></a></div></div></div><div class="hide-mobile"><div>Phone: 817-329-0102</div><div>Email: hello@magnoliafunctionalwellness.com</div><div>Address: 2111 Kirkwood Blvd, Suite 110, Southlake, TX 76092</div><div class="w-layout-grid grid-socials"><a href="https://www.facebook.com/magnoliafunctionalwellness/" target="_blank" class="social-wrap w-inline-block"><img src="img/site-icon.svg" loading="lazy" alt="Facebook" class="social-size-icon"/></a><a href="https://www.instagram.com/magnoliafunctionalwellness/" target="_blank" class="social-wrap w-inline-block"><img src="img/site-IG-Icon.svg" loading="lazy" alt="Instagram" class="social-size-icon"/></a><a href="https://www.youtube.com/@MagnoliaFunctionalWellness" target="_blank" class="social-wrap w-inline-block"><img src="img/site-Youtube.svg" loading="lazy" alt="YouTube" class="social-size-icon"/></a></div></div></div></div></div></nav></div><a href="#top" aria-current="page" class="navbar-link mfw-nav-p180 w-inline-block w--current"><div>Project 180</div></a><a href="https://www.magnoliafunctionalwellness.com/blog-posts" class="navbar-link w-inline-block"><div>Blog</div></a><a href="https://www.magnoliafunctionalwellness.com/contact-us" class="navbar-link w-inline-block"><div>Contact</div></a><a href="https://www.magnoliafunctionalwellness.com/reviews" class="navbar-link w-inline-block"><div>Reviews</div></a><a href="https://www.magnoliafunctionalwellness.com/membership" class="navbar-link w-inline-block"><div>Memberships</div></a></div><div class="navbar12_menu-buttons"><a href="https://www.optimantra.com/optimus/patient/patientaccess/practsNslotsNEW?sid=blljN2RZNnM5L3FIMUNwRmQ0c3Vpdz09&amp;unCryptedSid=1535568346&amp;pid=YUtwSGFMZzU3S1F0eDFvUlp5V0pYdz09&amp;lid=cno4NjQ4SGNlcGZZc3FTWWtIaE1NQT09&amp;addOnSids=" target="_blank" class="button is-secondary is-alternate is-nav w-button">Book Now</a></div></nav><div class="navbar12_menu-button w-nav-button"><div class="menu-icon1"><div class="menu-icon1_line-top"></div><div class="menu-icon1_line-middle"><div class="menu-icon1_line-middle-inner"></div></div><div class="menu-icon1_line-bottom"></div></div></div></div></div>
 <div id="p180">
 <main>
 
@@ -781,23 +831,27 @@ margin: 0rem !important;
  <div class="copy">
   <p class="eyebrow">PROJECT 180 · MAGNOLIA FUNCTIONAL WELLNESS</p>
   <h1><span class="h1a">Physician-supervised <span class="nw">GLP-1</span> weight loss in Southlake, TX</span> <span class="h1b">You’ve lost weight before. Let’s work on keeping it off.</span></h1>
-  <p class="para">Meet with our Southlake team every month, through your first 180 days and beyond. We’ll review your progress, discuss side effects, and adjust your plan. <span class="wide">When appropriate, your clinician may prescribe compounded semaglutide or compounded tirzepatide.</span></p>
-  <p class="free">Your first consultation and <span class="wide">body composition</span> scan are free.</p>
+  <p class="para">Meet with our Southlake team every month, through your first 180 days and beyond, for an in-person visit and body composition scan. <b class="wide">Your first consultation and scan are free.</b></p>
+  <p class="free slim">Your first consultation and scan are free.</p>
   <dl class="prices"><div><dt>Compounded semaglutide</dt><dd>$249<small>/mo</small></dd></div><div><dt>Compounded tirzepatide</dt><dd>$349<small>/mo</small></dd></div></dl>
-  <p class="same">Same monthly rate as your dose changes.</p>
+  <p class="same">Same rate as your dose changes. No minimum term.</p>
   <a class="btn" id="heroBtn" data-cta="hero" href="https://www.optimantra.com/optimus/patient/patientaccess/practsNslotsNEW?sid=blljN2RZNnM5L3FIMUNwRmQ0c3Vpdz09&amp;unCryptedSid=1535568346&amp;pid=YUtwSGFMZzU3S1F0eDFvUlp5V0pYdz09&amp;lid=cno4NjQ4SGNlcGZZc3FTWWtIaE1NQT09&amp;addOnSids=">Book My Free First Visit</a>
-  <aside class="call" aria-labelledby="callT"><h2 id="callT">The 180 Promise</h2>
-   <p>Below 5% weight loss at day 180? Eligible members receive free continued care until they reach 5%. New patients only, with no prior GLP-1 use and a starting BMI of 30 or higher.</p>
-   <p class="go"><a href="#milestone">See your 5% milestone <span aria-hidden="true">→</span></a> <a href="#eligibility">Full requirements</a></p></aside>
-  <p class="sub"><span>No credit card required to book.</span> <i aria-hidden="true">·</i> <a href="#pricing">See what’s included</a></p>
+  <p class="slim incl">Monthly visits, scans, and scheduled labs included.</p>
+  <p class="sub"><span>No credit card required to book.</span></p>
+  <p class="sub sw"><a href="#switch">Already taking a GLP-1? See how to switch.</a></p>
   <p class="disc">Medication is prescribed only when medically appropriate. Compounded medications are not <span style="white-space:nowrap">FDA-approved.</span></p>
  </div>
  <div class="pic"><picture><source media="(max-width:899px)" srcset="img/p180-team-hero-800.webp"><img src="img/p180-team-hero.webp" width="1100" height="1320" fetchpriority="high" alt="The Magnolia Functional Wellness care team at the Southlake clinic"></picture></div>
+</div>
+<div class="wrap callrow">
+  <aside class="call" aria-labelledby="callT"><h2 id="callT">The 180 Promise</h2>
+   <p>Below 5% weight loss at day 180? Eligible members receive free continued care until they reach 5%. New patients only, with no prior GLP-1 use and a starting BMI of 30 or higher.</p>
+   <p class="go"><a href="#milestone">See your 5% milestone <span aria-hidden="true">→</span></a> <a href="#eligibility">Full requirements</a></p></aside>
 </div></section>
 
 <section class="trust" aria-label="What sets our care apart"><ul class="wrap">
  <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v5a4.5 4.5 0 0 0 9 0V3M4.5 3H7M14 3h2.500M10.500 12.500V16a4.500 4.500 0 0 0 9 0v-2"/><circle cx="19.500" cy="12" r="2"/></svg><span>Board-certified, physician-led care</span></li>
- <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="1.500"/><path d="M4 10h16M8.500 3v4M15.500 3v4M9 15l2 2 4-4"/></svg><span>Monthly in-person appointments</span></li>
+ <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2"/><path d="M10.500 18.500h3M10 9.500l1.500 1.500 3-3"/></svg><span>Olina Premium included</span></li>
  <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.200"/><path d="M8 21v-6l-1-4.500h10L16 15v6M3 8V4h4M21 8V4h-4M3 17v4h3M21 17v4h-3"/></svg><span>Monthly body composition scans</span></li>
  <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v14.500a3 3 0 0 0 6 0V3M7.500 3h9M9 12h6"/></svg><span>In-house lab draws</span></li>
  <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3h4v3h-4zM8.500 6h7v3l1 2v10h-9V11l1-2zM12 13v5M9.500 15.500h5"/></svg><span>Medication included when prescribed</span></li>
@@ -816,7 +870,7 @@ margin: 0rem !important;
   <p>Meet with Dr. Farhan Abdullah, DO, or Rachael Bowen, FNP-C. We’ll review your health history, take a baseline body composition scan, and talk through your options.</p>
   <p>You don’t need to fast for your free consultation. If you enroll and arrive fasting, we can draw your baseline labs that day. Otherwise, we’ll arrange a fasting draw within seven days of enrollment.</p>
   <h3>Your first dose and Lipo-B injection</h3>
-  <p>If they’re clinically appropriate for you, your first medication dose and a Lipo-B injection are complimentary at your first visit. You don’t need to enroll or have lab results back first. Your clinician will review your history, tell you if anything needs checking before you start, and decide with you whether and when to begin.</p>
+  <p>If they’re clinically appropriate for you, your first medication dose and a Lipo-B injection are complimentary at your first visit. You don’t need to enroll. Your clinician will review your history, tell you if you need any testing before you start, and decide with you whether and when to begin.</p>
   <a class="btn" data-cta="visit" href="https://www.optimantra.com/optimus/patient/patientaccess/practsNslotsNEW?sid=blljN2RZNnM5L3FIMUNwRmQ0c3Vpdz09&amp;unCryptedSid=1535568346&amp;pid=YUtwSGFMZzU3S1F0eDFvUlp5V0pYdz09&amp;lid=cno4NjQ4SGNlcGZZc3FTWWtIaE1NQT09&amp;addOnSids=">Book My Free First Visit</a>
  </div>
  <div class="shots">
@@ -861,14 +915,52 @@ margin: 0rem !important;
  <div class="txt">
   <h2>What we do with your scan</h2>
   <p class="lead">A scale gives you one number. Your scan separates fat from muscle, so we can see what’s changing from month to month. If muscle is trending down, we’ll look at your protein, strength training, and dose with you, then decide what to adjust.</p>
-  <figure class="app"><img loading="lazy" src="img/olina-trend-520.png" width="520" height="403" alt="Olina app screen showing a skeletal muscle trend line between two scan dates"><figcaption>Olina keeps your scan trends in one place, along with meal tracking, protein targets, and workouts.</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="olina" id="olina"><div class="wrap split">
+ <div class="txt">
+  <p class="tag"><img src="img/olina-icon-128.webp" width="128" height="128" loading="lazy" alt="">OLINA PREMIUM · INCLUDED IN BOTH PLANS</p>
+  <h2>Meet Olina, Magnolia’s <span class="nw">GLP-1</span> app for the days between visits.</h2>
+  <p class="big">Not sure how much protein is on your plate? Snap a photo. Olina estimates it, and you confirm it before it counts toward your day.</p>
+  <p class="soft">Out to dinner and wondering what to order? Photograph the menu, and Olina suggests three options based on your protein and calorie goals.</p>
+  <p class="soft">Our team built Olina for Project 180 patients. Find a workout that fits your schedule and equipment, and follow your weight, body composition, and lab results over time.</p>
+ </div>
+ <figure class="screens">
+  <img loading="lazy" src="img/olina-food-log.webp" width="760" height="1164" alt="Olina’s food log with a daily protein goal, calories, and a button to photograph a meal">
+  <img class="two2" loading="lazy" src="img/olina-trend-700.webp" width="700" height="543" alt="Olina’s skeletal muscle trend across three body composition scans">
+  <figcaption>Shown with a demo account.</figcaption>
+ </figure>
+</div></section>
+
+<section class="also coal" aria-labelledby="alsoT"><div class="wrap">
+ <img loading="lazy" src="img/red-light-bed.webp" width="735" height="490" alt="The full-body red and near-infrared light bed at Magnolia Functional Wellness in Southlake">
+ <div>
+  <h2 id="alsoT">Also included at our Southlake clinic</h2>
+  <div class="pair">
+   <div><h3>Full-body red light therapy</h3><p>Both plans include one session each month in our full-body red and near-infrared light bed.</p></div>
+   <div><h3>Lipo-B injection</h3><p>Your monthly membership also includes a Lipo-B injection when your clinician determines it’s appropriate for you.</p></div>
+  </div>
+  <p class="fee">Both are included in your monthly price. No extra fees.</p>
  </div>
 </div></section>
 
 <section class="light" id="pricing"><div class="wrap">
  <h2>Your dose may change. Your monthly price stays the same.</h2>
  <dl class="two"><div><dt>Compounded semaglutide</dt><dd>$249<small>/month</small></dd></div><div><dt>Compounded tirzepatide</dt><dd>$349<small>/month</small></dd></div></dl>
- <p class="rate">Your rate stays the same for as long as you stay on that plan. There’s no introductory rate that expires, and no extra charge when your clinician adjusts your dose. Your first consultation and scan are free.</p>
+ <p class="rate">One monthly price covers everything below, for as long as you stay on that plan. There’s no introductory rate that expires, and no extra charge when your clinician adjusts your dose.</p>
+ <h3 style="margin-top:36px">Both memberships include</h3>
+ <ul class="inc">
+  <li>Your prescribed medication, <a href="https://www.magnoliafunctionalwellness.com/services/semaglutide">compounded semaglutide</a> or <a href="https://www.magnoliafunctionalwellness.com/services/tirzepatide">compounded tirzepatide</a></li>
+  <li>A monthly in-person visit</li>
+  <li>A monthly body composition scan</li>
+  <li>Baseline and six-month labs</li>
+  <li>Side-effect support</li>
+  <li><a href="#olina">Olina Premium</a></li>
+  <li>One full-body red light session each month</li>
+  <li>A monthly Lipo-B injection, when clinically appropriate</li>
+  <li>Maintenance planning</li>
+ </ul>
  <div class="dfw" id="compare">
   <div><h3>How does Project 180 compare with buying care separately in DFW?</h3>
   <p>We looked at prices from several Dallas–Fort Worth providers for medication, visits, lab work, and other services included in Project 180. Here’s an example of what those services could cost if you bought them separately.</p></div>
@@ -910,18 +1002,6 @@ margin: 0rem !important;
   <h4>How we worked out the ranges</h4>
   <p>For each clinic, we took its published price at both doses and found the difference for four weekly doses. The ranges show the smallest and largest differences. Some clinics charge separately for office visits, labs, or follow-up.</p>
  </div></details>
- <h3 style="margin-top:36px">Both memberships include</h3>
- <ul class="inc">
-  <li>Your prescribed medication, <a href="https://www.magnoliafunctionalwellness.com/services/semaglutide">compounded semaglutide</a> or <a href="https://www.magnoliafunctionalwellness.com/services/tirzepatide">compounded tirzepatide</a></li>
-  <li>A monthly in-person visit</li>
-  <li>A monthly body composition scan</li>
-  <li>Baseline and six-month labs</li>
-  <li>Side-effect support</li>
-  <li>Olina Premium</li>
-  <li>A monthly red light session</li>
-  <li>Lipo-B injections, where appropriate</li>
-  <li>Maintenance planning</li>
- </ul>
  <p style="margin-bottom:22px">Your first payment is due when you sign up. Membership then renews automatically each month, with no minimum term. To cancel, let us know before your next payment processes.</p>
  <a class="btn" data-cta="pricing" href="https://www.optimantra.com/optimus/patient/patientaccess/practsNslotsNEW?sid=blljN2RZNnM5L3FIMUNwRmQ0c3Vpdz09&amp;unCryptedSid=1535568346&amp;pid=YUtwSGFMZzU3S1F0eDFvUlp5V0pYdz09&amp;lid=cno4NjQ4SGNlcGZZc3FTWWtIaE1NQT09&amp;addOnSids=">Book My Free First Visit</a>
  <p class="disc">Medication is prescribed only when medically appropriate. Compounded medications are not <span style="white-space:nowrap">FDA-approved.</span></p>
@@ -953,7 +1033,7 @@ margin: 0rem !important;
 #p180 details>div>*+h4{margin-top:32px}
 @media(max-width:899px){#p180 .wide{display:none}
 #p180 .dfw{grid-template-columns:1fr}
-#p180 .same{margin:-4px 0 12px;font-size:15px}
+#p180 .same{margin:-4px 0 12px;font-size:15px;text-wrap:balance}
 #p180 .h1a{font-size:17px;margin-bottom:6px}
 #p180 .sup{margin-bottom:4px}
 }
@@ -1016,7 +1096,7 @@ margin: 0rem !important;
   <details><summary>Who will I see?</summary><div><p>Dr. Farhan Abdullah, DO, or Rachael Bowen, FNP-C. You can choose either one when you book and see the open times for each. <a href="#care-team">See who supervises your care.</a></p></div></details>
   <details><summary>Will I be prescribed medication?</summary><div><p>Only if it’s medically appropriate. Your clinician will consider your history and goals, then talk with you about <a href="https://www.magnoliafunctionalwellness.com/services/semaglutide">compounded semaglutide</a>, <a href="https://www.magnoliafunctionalwellness.com/services/tirzepatide">compounded tirzepatide</a>, or a different approach. We can’t promise a prescription or a dose on the day you visit. Compounded medications are not <span style="white-space:nowrap">FDA-approved.</span></p></div></details>
   <details><summary>How is a compounded GLP-1 different from an FDA-approved one?</summary><div><p>Compounded semaglutide and compounded tirzepatide are not <span style="white-space:nowrap">FDA-approved.</span> The FDA doesn’t review compounded medications for safety, effectiveness, or quality before they’re sold. FDA-approved medications, such as Wegovy and Zepbound, go through that review.</p><p>A compounded medication may be considered when an approved one doesn’t meet a patient’s medical needs. Your clinician will talk through both with you, and there’s no automatic prescription for either. <a href="https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss" target="_blank" rel="noopener">Read the FDA’s guidance.</a></p></div></details>
-  <details><summary>How much does Project 180 cost?</summary><div><p>Project 180 is $249 a month with compounded semaglutide or $349 a month with compounded tirzepatide. Both include your prescribed medication, monthly in-person visits and body composition scans, baseline and six-month labs, side-effect support, Olina Premium, a monthly red light session, Lipo-B where appropriate, and maintenance planning.</p></div></details>
+  <details><summary>How much does Project 180 cost?</summary><div><p>Project 180 at Magnolia Functional Wellness in Southlake costs $249 a month for compounded semaglutide or $349 a month for compounded tirzepatide. Your price stays the same as your dose changes on the same plan.</p><p>Both plans include your prescribed medication, monthly in-person visits and body composition scans, baseline and six-month labs, side-effect support, maintenance planning, Olina Premium, one full-body red light session each month, and a monthly Lipo-B injection when clinically appropriate.</p><p>Medication is prescribed only when medically appropriate. Compounded medications are not <span style="white-space:nowrap">FDA-approved.</span></p></div></details>
   <details><summary>I’ve lost weight before and gained it back. What’s different here?</summary><div><p>We plan for it. Regaining weight is common, because the body pushes back after weight loss. Your monthly visits and scans help us catch a change early, and maintenance planning is part of your membership from the start. For many people, staying on medication is part of keeping weight off.</p></div></details>
   <details><summary>What if I have side effects?</summary><div><p>Call us. You don’t have to wait for your next visit. Nausea, constipation, and diarrhea are the most common side effects with these medications, especially as the dose goes up. Your clinician can slow the increases, change your dose, or talk through other options with you. If you have severe or lasting stomach pain, trouble breathing, or swelling of your face or throat, get emergency care right away.</p></div></details>
   <details><summary>Will I pay more in month four or if my dose increases?</summary><div><p>No. Project 180 stays at $249 a month for compounded semaglutide or $349 a month for compounded tirzepatide for as long as you stay on that plan. A dose change within your plan does not change your rate. If you switch medications, the other plan’s price applies. <a href="#pricing">See pricing.</a></p></div></details>
@@ -1028,7 +1108,7 @@ margin: 0rem !important;
   <details id="how-much"><summary>How much weight do people lose?</summary><div><p>It varies from person to person, and 5% isn’t where most people in the major studies stopped.</p><p>In a 68-week study of Wegovy (semaglutide 2.4 mg), people lost an average of 14.9% of their body weight, and 86% lost at least 5%. In a 72-week study of tirzepatide, the medication in Zepbound, people on the highest dose lost an average of 20.9%, and 91% lost at least 5%.</p><p>Those studies ran longer than 180 days, included lifestyle changes, and left out people with diabetes. They tested the manufacturers’ products, not the compounded medications we prescribe, which are not <span style="white-space:nowrap">FDA-approved</span> and weren’t part of either study. Individual results vary.</p><p class="fine">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/33567185/" target="_blank" rel="noopener">STEP 1, New England Journal of Medicine, 2021</a>, and <a href="https://pubmed.ncbi.nlm.nih.gov/35658024/" target="_blank" rel="noopener">SURMOUNT-1, New England Journal of Medicine, 2022</a>.</p></div></details>
   <details><summary>What happens after day 180?</summary><div><p>Your care continues, and there is no price increase at day 180. If you continue on the same paid plan, your rate stays the same. Members who qualify for the <a href="#the-180-promise">180 Promise</a> receive continued care at no charge until they reach the 5% milestone.</p><p>If you still want to lose weight, we keep working toward your goal. If you’re where you want to be, you and your clinician agree on a maintenance plan. For many people, weight is a long-term health condition, and staying on medication is a sound choice. If coming off makes sense for you, we’ll plan it together.</p></div></details>
   <details><summary>Do I have to give myself injections?</summary><div><p>No. You can come in weekly and we’ll give you your injection here.</p></div></details>
-  <details><summary>Where are you, and is this an online program?</summary><div><p>Project 180 is in person at 2111 Kirkwood Blvd, Suite 110, Southlake, TX 76092. Patients come from Southlake, Grapevine, Colleyville, Keller, Westlake, Trophy Club, Flower Mound, and across Dallas-Fort Worth.</p></div></details>
+  <details><summary>Where are you, and is this an online program?</summary><div><p>Project 180 is in person at 2111 Kirkwood Blvd, Suite 110, Southlake, TX 76092. Patients come from Southlake, Grapevine, Colleyville, Keller, Westlake, Trophy Club, Flower Mound, and across Dallas-Fort Worth. <a href="https://www.magnoliafunctionalwellness.com/guides/glp-1-weight-loss-dallas-tx">Traveling from Dallas?</a></p></div></details>
  </div>
 </div></section>
 
