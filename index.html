@@ -11,6 +11,7 @@
 <meta property="og:title" content="Project 180: Medical Weight Loss in Southlake, TX">
 <meta property="og:description" content="Meet with our Southlake medical team every month for 180 days. Your first consultation and body composition scan are free.">
 <script src="milestone.js" defer></script>
+<link rel="stylesheet" href="site/site.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500&display=swap">
@@ -445,184 +446,486 @@
   }
  ]
 }</script>
-<style>
-:root{--black:#0a0b0a;--coal:#141512;--cream:#f5f1e8;--ink:#1a1814;--gold:#c0963f;--gold-lt:#d8b365;--gold-dk:#7a5a17;--mute-d:#b9b3a5;--mute-l:#5a5447;--line-d:rgba(245,241,232,.17);--line-l:rgba(26,24,20,.18);--bar:0px;color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--black);color:var(--cream);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance;font-variant-numeric:lining-nums}
-h1{font-size:clamp(30px,4.3vw,58px)}h2{font-size:clamp(30px,3.6vw,48px)}h3{font-size:22px;line-height:1.25}
-p{margin:0}a{color:inherit;text-underline-offset:4px}img{display:block;max-width:100%;height:auto}
-:focus-visible{outline:3px solid var(--gold-lt);outline-offset:3px}
-.light :focus-visible{outline-color:var(--gold-dk)}
-.wrap{max-width:1240px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left)) max(20px,env(safe-area-inset-right))}
-section{padding-block:clamp(56px,8vw,112px)}
-.coal{background:var(--coal)}.light{background:var(--cream);color:var(--ink)}
-.lead{color:var(--mute-d);max-width:62ch}.light .lead{color:var(--mute-l)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 28px;background:var(--gold);color:var(--black);font-weight:700;font-size:17px;line-height:1.2;text-decoration:none;border-radius:4px;text-align:center;transition:background .2s}
-.btn:hover{background:var(--gold-lt)}
-
-/* header */
-.top{position:sticky;top:0;z-index:20;background:var(--black);border-bottom:1px solid var(--line-d);padding-top:env(safe-area-inset-top)}
-.top .wrap{display:flex;align-items:center;gap:28px;min-height:76px}
-.top img{width:128px;height:auto}
-.top nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
-.top nav a,.top .tel{text-decoration:none;white-space:nowrap;padding-block:12px}
-.top nav a:hover{color:var(--gold-lt)}
-.top .tel{font-weight:600;font-size:15px}
-.top .btn{min-height:46px;font-size:15px;padding:10px 20px}
-
-/* hero */
-.hero{padding:0}
-.hero .grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);max-width:1440px;margin:0 auto;min-height:min(780px,calc(100vh - 77px))}
-.hero .copy{padding:clamp(28px,4vw,56px) clamp(20px,4.5vw,72px);padding-left:max(20px,calc((100vw - 1240px)/2 + 20px));display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
-@media(min-width:1440px){.hero .copy{padding-left:120px}}
-.eyebrow{font-size:13px;letter-spacing:.1em;color:var(--gold-lt);font-weight:600;margin-bottom:14px}
-.hero .para{color:var(--mute-d);margin-top:18px;max-width:54ch}
-.free{font-weight:600;font-size:18px;line-height:1.4;margin-top:20px}
-.prices{display:grid;grid-template-columns:1fr 1fr;width:100%;max-width:520px;margin:18px 0 20px;border-block:1px solid var(--line-d)}
-.prices div{padding:12px 0}.prices div+div{padding-left:22px;border-left:1px solid var(--line-d)}
-.prices dt{font-size:15px;line-height:1.3;color:var(--mute-d)}
-.prices dd{margin:2px 0 0;font:400 34px/1.1 "Playfair Display",Georgia,serif;font-variant-numeric:lining-nums}
-.prices small{font:500 16px "DM Sans",sans-serif;color:var(--mute-d)}
-.sub{font-size:15px;margin-top:12px}.sub a{font-weight:600;white-space:nowrap}.sub i{font-style:normal;margin:0 6px}
-.disc{font-size:14px;line-height:1.5;color:#d6d0c2;margin-top:10px;max-width:60ch}
-.light .disc{color:var(--mute-l)}
-.hero .pic{position:relative;overflow:hidden}
-.hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
-
-/* promise callout */
-.call{width:100%;max-width:520px;margin-top:16px;border:1px solid var(--gold);border-radius:4px;padding:15px 18px 7px}
-.call h2{font-size:21px;color:var(--gold-lt)}.call p{font-size:15.5px;line-height:1.5;margin-top:5px}
-.call .go{display:flex;flex-wrap:wrap;gap:0 22px;font-size:15px}.call .go a{padding-block:9px}.call .go a:first-child{font-weight:600;color:var(--gold-lt)}
-
-/* trust strip */
-.trust{padding-block:22px;border-top:1px solid var(--line-d)}
-.trust ul{list-style:none;margin-block:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 22px}
-.trust li{display:flex;gap:10px;align-items:center;font-size:14.5px;line-height:1.35}.trust svg{flex:none;color:var(--gold-lt)}
-
-/* plateau */
-.stall .split{align-items:center;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}.stall .txt>*+*{margin-top:18px}
-.stall img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 22%;border-radius:4px}
-.stall .key{font:400 clamp(22px,2vw,27px)/1.3 "Playfair Display",Georgia,serif;color:var(--gold-lt)}
-
-/* savings */
-.save{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums lining-nums;margin-bottom:12px}
-.save caption{text-align:left;font:400 22px/1.25 "Playfair Display",Georgia,serif;padding-bottom:8px}
-.save th,.save td{padding:14px 0 14px 12px;border-top:1px solid var(--line-l);text-align:right;font-weight:400}
-.save th:first-child{text-align:left;padding-left:0;line-height:1.4}.save thead th{border:0;font-size:15px;color:var(--mute-l);padding-block:6px}
-.save .us>*{font-weight:700;border-top:2px solid var(--gold)}.save .sv>*{font-weight:700;color:var(--gold-dk);border-bottom:2px solid var(--gold)}.save .sv td{font-size:24px}
-
-/* clinicians */
-.team{padding-block:36px;border-top:1px solid var(--line-d)}
-.team .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,64px)}
-.person{display:flex;gap:20px;align-items:center}
-.person img{width:112px;height:132px;object-fit:cover;object-position:50% 20%;border-radius:4px;flex:none}
-.person h2{font-size:23px}.person p{color:var(--mute-d);font-size:16px;line-height:1.5}
-.person .role{color:var(--gold-lt);font-weight:600}
-
-/* visit */
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
-.visit .txt>*+*{margin-top:18px}
-.shots{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;gap:14px}
-.shots figure{margin:0}.shots img{width:100%;height:100%;object-fit:cover;border-radius:4px}
-.shots figcaption{font-size:14px;color:var(--mute-l);margin-top:6px}
-.shots figure{display:flex;flex-direction:column}.shots .a{grid-row:1/3}
-.shots .a img{aspect-ratio:3/4.35}.shots .b img,.shots .c img{aspect-ratio:1/1;object-position:50% 25%}.shots .b img{object-position:50% 9%}
-
-/* timeline */
-.time{list-style:none;margin:clamp(30px,4vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
-.time li{position:relative;padding:30px 24px 0 0;border-top:1px solid var(--gold)}
-.time li::before{content:"";position:absolute;top:-6px;left:0;width:11px;height:11px;border-radius:50%;background:var(--gold)}
-.time h3{margin-bottom:8px}.time p{color:var(--mute-d);font-size:16px;line-height:1.55}
-
-/* scan */
-.scan table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums lining-nums}
-.scan caption{text-align:left;font-weight:600;padding-bottom:10px}
-.scan th,.scan td{text-align:right;padding:13px 0 13px 10px;border-top:1px solid var(--line-d);font-weight:400}
-.scan th:first-child{text-align:left;padding-left:0}.scan thead th{font-size:14px;color:var(--mute-d);border:0}
-.scan tbody th{font-weight:500}.scan td:last-child{color:var(--gold-lt);font-weight:600}
-.fine{font-size:14px;line-height:1.5;color:var(--mute-d);margin-top:12px}.light .fine{color:var(--mute-l)}
-.scan .txt>*+*{margin-top:18px}
-.app{margin:32px 0 0;display:grid;grid-template-columns:220px 1fr;gap:22px;align-items:center}
-.app img{border-radius:8px;border:1px solid var(--line-d)}.app figcaption{color:var(--mute-d);font-size:16px}
-
-/* pricing */
-.two{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--ink);margin:32px 0 30px}
-.two div{padding:24px 0}.two div+div{padding-left:clamp(18px,4vw,56px);border-left:1px solid var(--line-l)}
-.two dt{font-size:18px;font-weight:500;line-height:1.3}.two dd{margin:4px 0 0;font:400 clamp(44px,6.5vw,80px)/1 "Playfair Display",Georgia,serif;font-variant-numeric:lining-nums}
-.two small{font:500 18px "DM Sans",sans-serif;color:var(--mute-l)}
-.inc{list-style:none;margin:16px 0 28px;padding:0;columns:2;column-gap:clamp(24px,4vw,56px)}
-.inc li{break-inside:avoid;padding:11px 0;border-bottom:1px solid var(--line-l)}
-
-/* promise */
-.promise .split{margin-top:0}.promise .txt>*+*{margin-top:18px}
-.name{color:var(--gold-lt);font-weight:600;font-size:18px}
-.cond h3{margin-bottom:8px}.cond ul{margin:0 0 14px;padding:0;list-style:none}
-.cond li{padding:10px 0;border-top:1px solid var(--line-d);font-size:16px;line-height:1.5}
-details{border-block:1px solid var(--line-d)}.light details{border-color:var(--line-l)}
-details+details{border-top:0}
-summary{cursor:pointer;font-weight:600;padding:17px 40px 17px 0;position:relative;list-style:none;line-height:1.4}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";position:absolute;right:6px;top:22px;width:9px;height:9px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
-details[open]>summary::after{transform:rotate(-135deg);top:27px}
-details>div{padding:0 0 20px;max-width:68ch}details>div>*+*{margin-top:12px}
-#how-much{scroll-margin-top:100px}#milestone{display:block;margin-top:clamp(40px,6vw,80px);scroll-margin-top:90px}
-
-/* faq + close */
-.faq .split{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
-.switch .split{align-items:center}
-.close{text-align:left}.close .btn{margin-top:26px}
-footer{border-top:1px solid var(--line-d);padding:36px 0 calc(36px + var(--bar));font-size:15px;color:var(--mute-d)}
-footer .wrap{display:grid;grid-template-columns:1fr auto;gap:20px 40px}
-footer p+p{margin-top:6px}footer a,.top .tel{display:inline-block;padding-block:6px}.lk{background:none;border:0;padding:10px 0;font:inherit;font-weight:600;color:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
-
-/* sticky booking */
-.stick{display:none}
-@media(max-width:899px){
- .stick{display:block;visibility:hidden;position:fixed;z-index:30;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--black);border-top:1px solid var(--line-d);transform:translateY(105%);transition:transform .25s,visibility .25s}
- .stick .btn{width:100%;min-height:52px}
- .stick.on{transform:none;visibility:visible}
- body{--bar:74px}html{scroll-padding-bottom:90px;scroll-padding-top:72px}
- .top .wrap{min-height:58px;gap:14px;justify-content:space-between}
- .top img{width:96px}.top .btn,.top nav .wide{display:none}.top nav{gap:0;font-size:15px}.top .tel{font-size:15px}
- .hero .grid{grid-template-columns:1fr;min-height:0}
- .hero .pic{order:-1;height:clamp(150px,25vh,340px)}
- .hero .pic img{object-position:50% 37%}
- .hero .copy{padding:16px 20px 32px}
- .eyebrow{margin-bottom:6px}.free{margin-top:10px;font-size:17px}
- .hero .para{order:9;margin-top:20px}.prices{margin:10px 0 14px;max-width:none}.prices div{padding:8px 0}.prices div+div{padding-left:16px}
- .prices dd{font-size:30px}.hero .btn{width:100%}.sub{margin-top:8px;font-size:14px}.sub i{margin:0 2px}.disc{margin-top:6px}
- .split,.faq .split,.stall .split{grid-template-columns:1fr}
- .trust ul{grid-template-columns:repeat(3,minmax(0,1fr))}.stall img{aspect-ratio:4/3;object-position:50% 14%}
- .call{max-width:none;margin-top:14px;padding:13px 16px 5px}
- .time{grid-template-columns:1fr;border-left:1px solid var(--gold);margin-left:5px}
- .time li{border:0;padding:0 0 24px 24px}.time li::before{left:-6px;top:9px}.time li:last-child{padding-bottom:0}.time h3{margin-bottom:4px}
+<style>#p180{--black:#0a0b0a;--coal:#141512;--cream:#f5f1e8;--ink:#1a1814;--gold:#c0963f;--gold-lt:#d8b365;--gold-dk:#7a5a17;--mute-d:#b9b3a5;--mute-l:#5a5447;--line-d:rgba(245,241,232,.17);--line-l:rgba(26,24,20,.18);--bar:0px;color-scheme:dark}
+#p180,#p180 *{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+#p180{margin:0;background:var(--black);color:var(--cream);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+#p180 h1,#p180 h2,#p180 h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;line-height:1.12;margin:0;text-transform:none;letter-spacing:normal;text-wrap:balance;font-variant-numeric:lining-nums}
+#p180 h1{font-size:clamp(30px,4.3vw,58px)}
+#p180 h2{font-size:clamp(30px,3.6vw,48px)}
+#p180 h3{font-size:22px;line-height:1.25}
+#p180 p{margin:0}
+#p180 a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+#p180 figure{margin:0}
+#p180 figcaption{text-align:left}
+#p180 img{display:block;max-width:100%;height:auto}
+#p180 :focus-visible{outline:3px solid var(--gold-lt);outline-offset:3px}
+#p180 [tabindex="-1"]:focus{outline:0}
+#p180 .light :focus-visible{outline-color:var(--gold-dk)}
+#p180 .wrap{max-width:1240px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left)) max(20px,env(safe-area-inset-right))}
+#p180 section{padding-block:clamp(56px,8vw,112px)}
+#p180 .coal{background:var(--coal)}
+#p180 .light{background:var(--cream);color:var(--ink)}
+#p180 .lead{color:var(--mute-d);max-width:62ch}
+#p180 .light .lead{color:var(--mute-l)}
+#p180 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 28px;background:var(--gold);color:var(--black);font-weight:700;font-size:17px;line-height:1.2;text-decoration:none;border-radius:4px;text-align:center;transition:background .2s}
+#p180 .btn:hover{background:var(--gold-lt)}
+#p180 .hero{padding:0}
+#p180 .hero .grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);max-width:1440px;margin:0 auto;min-height:min(780px,calc(100vh - 111px))}
+#p180 .hero .copy{padding:clamp(24px,2.6vw,40px) clamp(20px,4.5vw,72px);padding-left:max(20px,calc((100vw - 1240px)/2 + 20px));display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+@media(min-width:1440px){#p180 .hero .copy{padding-left:120px}
 }
-@media(min-width:641px) and (max-width:899px){.stall .split{grid-template-columns:1.25fr .75fr}.stall img{aspect-ratio:3/4.4;object-position:50% 22%}}
-@media(max-width:640px){
- .team .wrap{grid-template-columns:1fr}.person img{width:92px;height:108px}
- .trust ul{grid-template-columns:1fr 1fr;gap:16px 14px}.trust li{align-items:flex-start}
- .inc{columns:1}.app{grid-template-columns:130px 1fr;gap:16px}footer .wrap{grid-template-columns:1fr}
- .scan table{font-size:16px}
+#p180 .eyebrow{font-size:13px;letter-spacing:.1em;color:var(--gold-lt);font-weight:600;margin-bottom:14px}
+#p180 .hero .para{color:var(--mute-d);margin-top:18px;max-width:54ch}
+#p180 .free{font-weight:600;font-size:18px;line-height:1.4;margin-top:20px}
+#p180 .prices{display:grid;grid-template-columns:1fr 1fr;width:100%;max-width:520px;margin:18px 0 20px;border-block:1px solid var(--line-d)}
+#p180 .prices div{padding:12px 0}
+#p180 .prices div+div{padding-left:22px;border-left:1px solid var(--line-d)}
+#p180 .prices dt{font-size:15px;line-height:1.3;color:var(--mute-d)}
+#p180 .prices dd{margin:2px 0 0;font:400 34px/1.1 "Playfair Display",Georgia,serif;font-variant-numeric:lining-nums}
+#p180 .prices small{font:500 16px "DM Sans",sans-serif;color:var(--mute-d)}
+#p180 .sub{font-size:15px;margin-top:12px}
+#p180 .sub a{font-weight:600;white-space:nowrap}
+#p180 .sub i{font-style:normal;margin:0 6px}
+#p180 .disc{font-size:14px;line-height:1.5;color:#d6d0c2;margin-top:10px;max-width:60ch}
+#p180 .light .disc{color:var(--mute-l)}
+#p180 .hero .pic{position:relative;overflow:hidden}
+#p180 .hero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+#p180 .call{width:100%;max-width:520px;margin-top:16px;border:1px solid var(--gold);border-radius:4px;padding:15px 18px 7px}
+#p180 .call h2{font-size:21px;color:var(--gold-lt)}
+#p180 .call p{font-size:15.5px;line-height:1.5;margin-top:5px}
+#p180 .call .go{display:flex;flex-wrap:wrap;gap:0 22px;font-size:15px}
+#p180 .call .go a{padding-block:9px}
+#p180 .call .go a:first-child{font-weight:600;color:var(--gold-lt)}
+#p180 .trust{padding-block:22px;border-top:1px solid var(--line-d)}
+#p180 .trust ul{list-style:none;margin-block:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 22px}
+#p180 .trust li{display:flex;gap:10px;align-items:center;font-size:14.5px;line-height:1.35}
+#p180 .trust svg{flex:none;color:var(--gold-lt)}
+#p180 .stall .split{align-items:center;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+#p180 .stall .txt>*+*{margin-top:18px}
+#p180 .stall img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 22%;border-radius:4px}
+#p180 .stall .key{font:400 clamp(22px,2vw,27px)/1.3 "Playfair Display",Georgia,serif;color:var(--gold-lt)}
+#p180 .save{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums lining-nums;margin-bottom:12px}
+#p180 .save caption{text-align:left;font:400 22px/1.25 "Playfair Display",Georgia,serif;padding-bottom:8px}
+#p180 .save th,#p180 .save td{padding:14px 0 14px 12px;border-top:1px solid var(--line-l);text-align:right;font-weight:400}
+#p180 .save th:first-child{text-align:left;padding-left:0;line-height:1.4}
+#p180 .save thead th{border:0;font-size:15px;color:var(--mute-l);padding-block:6px}
+#p180 .save .us>*{font-weight:700;border-top:2px solid var(--gold)}
+#p180 .save .sv>*{font-weight:700;color:var(--gold-dk);border-bottom:2px solid var(--gold)}
+#p180 .save .sv td{font-size:24px}
+#p180 .team{padding-block:36px;border-top:1px solid var(--line-d)}
+#p180 .team .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,64px)}
+#p180 .person{display:flex;gap:20px;align-items:center}
+#p180 .person img{width:112px;height:132px;object-fit:cover;object-position:50% 20%;border-radius:4px;flex:none}
+#p180 .person h2{font-size:23px}
+#p180 .person p{color:var(--mute-d);font-size:16px;line-height:1.5}
+#p180 .person .role{color:var(--gold-lt);font-weight:600}
+#p180 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+#p180 .visit .txt>*+*{margin-top:18px}
+#p180 .shots{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;gap:14px}
+#p180 .shots figure{margin:0}
+#p180 .shots img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+#p180 .shots figcaption{font-size:14px;color:var(--mute-l);margin-top:6px}
+#p180 .shots figure{display:flex;flex-direction:column}
+#p180 .shots .a{grid-row:1/3}
+#p180 .shots .a img{aspect-ratio:3/4.35}
+#p180 .shots .b img,#p180 .shots .c img{aspect-ratio:1/1;object-position:50% 25%}
+#p180 .shots .b img{object-position:50% 9%}
+#p180 .time{list-style:none;margin:clamp(30px,4vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+#p180 .time li{position:relative;padding:30px 24px 0 0;border-top:1px solid var(--gold)}
+#p180 .time li::before{content:"";position:absolute;top:-6px;left:0;width:11px;height:11px;border-radius:50%;background:var(--gold)}
+#p180 .time h3{margin-bottom:8px}
+#p180 .time p{color:var(--mute-d);font-size:16px;line-height:1.55}
+#p180 .scan table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums lining-nums}
+#p180 .scan caption{text-align:left;font-weight:600;padding-bottom:10px}
+#p180 .scan th,#p180 .scan td{text-align:right;padding:13px 0 13px 10px;border-top:1px solid var(--line-d);font-weight:400}
+#p180 .scan th:first-child{text-align:left;padding-left:0}
+#p180 .scan thead th{font-size:14px;color:var(--mute-d);border:0}
+#p180 .scan tbody th{font-weight:500}
+#p180 .scan td:last-child{color:var(--gold-lt);font-weight:600}
+#p180 .fine{font-size:14px;line-height:1.5;color:var(--mute-d);margin-top:12px}
+#p180 .light .fine{color:var(--mute-l)}
+#p180 .scan .txt>*+*{margin-top:18px}
+#p180 .app{margin:32px 0 0;display:grid;grid-template-columns:220px 1fr;gap:22px;align-items:center}
+#p180 .app img{border-radius:8px;border:1px solid var(--line-d)}
+#p180 .app figcaption{color:var(--mute-d);font-size:16px}
+#p180 .two{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--ink);margin:32px 0 30px}
+#p180 .two div{padding:24px 0}
+#p180 .two div+div{padding-left:clamp(18px,4vw,56px);border-left:1px solid var(--line-l)}
+#p180 .two dt{font-size:18px;font-weight:500;line-height:1.3}
+#p180 .two dd{margin:4px 0 0;font:400 clamp(44px,6.5vw,80px)/1 "Playfair Display",Georgia,serif;font-variant-numeric:lining-nums}
+#p180 .two small{font:500 18px "DM Sans",sans-serif;color:var(--mute-l)}
+#p180 .inc{list-style:none;margin:16px 0 28px;padding:0;columns:2;column-gap:clamp(24px,4vw,56px)}
+#p180 .inc li{break-inside:avoid;padding:11px 0;border-bottom:1px solid var(--line-l)}
+#p180 .promise .split{margin-top:0}
+#p180 .promise .txt>*+*{margin-top:18px}
+#p180 .name{color:var(--gold-lt);font-weight:600;font-size:18px}
+#p180 .cond h3{margin-bottom:8px}
+#p180 .cond ul{margin:0 0 14px;padding:0;list-style:none}
+#p180 .cond li{padding:10px 0;border-top:1px solid var(--line-d);font-size:16px;line-height:1.5}
+#p180 details{border-block:1px solid var(--line-d)}
+#p180 .light details{border-color:var(--line-l)}
+#p180 details+details{border-top:0}
+#p180 summary{cursor:pointer;font-weight:600;padding:17px 40px 17px 0;position:relative;list-style:none;line-height:1.4}
+#p180 summary::-webkit-details-marker{display:none}
+#p180 summary::after{content:"";position:absolute;right:6px;top:22px;width:9px;height:9px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#p180 details[open]>summary::after{transform:rotate(-135deg);top:27px}
+#p180 details>div{padding:0 0 20px;max-width:68ch}
+#p180 details>div>*+*{margin-top:12px}
+#p180 #how-much{scroll-margin-top:100px}
+#p180 #milestone{display:block;margin-top:clamp(40px,6vw,80px);scroll-margin-top:90px}
+#p180 .faq .split{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+#p180 .switch .split{align-items:center}
+#p180 .close{text-align:left}
+#p180 .close .btn{margin-top:26px}
+#p180 .end{border-top:1px solid var(--line-d);padding:22px 0 calc(22px + var(--bar));font-size:15px;color:var(--mute-d)}
+#p180 .end .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 40px}
+#p180 .end a{display:inline-block;padding-block:6px}
+#p180 .lk{background:none;border:0;padding:10px 0;font:inherit;font-weight:600;color:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+#p180 .stick{display:none}
+@media(max-width:899px){#p180 .stick{display:block;visibility:hidden;position:fixed;z-index:30;inset:auto 0 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--black);border-top:1px solid var(--line-d);transform:translateY(105%);transition:transform .25s,visibility .25s}
+#p180 .stick .btn{width:100%;min-height:52px}
+#p180 .stick.on{transform:none;visibility:visible}
+#p180{--bar:74px}
+html{scroll-padding-bottom:90px;scroll-padding-top:88px}
+#p180 .hero .grid{grid-template-columns:1fr;min-height:0}
+#p180 .hero .pic{order:-1;height:clamp(118px,21vh,340px)}
+#p180 .hero .pic img{object-position:50% 37%}
+#p180 .hero .copy{padding:16px 20px 32px}
+#p180 .eyebrow{margin-bottom:6px}
+#p180 .free{margin-top:10px;font-size:17px}
+#p180 .hero .para{order:9;margin-top:20px}
+#p180 .prices{margin:10px 0 14px;max-width:none}
+#p180 .prices div{padding:8px 0}
+#p180 .prices div+div{padding-left:16px}
+#p180 .prices dd{font-size:30px}
+#p180 .hero .btn{width:100%}
+#p180 .sub{margin-top:8px;font-size:14px}
+#p180 .sub i{margin:0 2px}
+#p180 .disc{margin-top:6px}
+#p180 .split,#p180 .faq .split,#p180 .stall .split{grid-template-columns:1fr}
+#p180 .trust ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+#p180 .stall img{aspect-ratio:4/3;object-position:50% 14%}
+#p180 .call{max-width:none;margin-top:14px;padding:13px 16px 5px}
+#p180 .time{grid-template-columns:1fr;border-left:1px solid var(--gold);margin-left:5px}
+#p180 .time li{border:0;padding:0 0 24px 24px}
+#p180 .time li::before{left:-6px;top:9px}
+#p180 .time li:last-child{padding-bottom:0}
+#p180 .time h3{margin-bottom:4px}
 }
-@media(max-width:425px){.sub i{display:none}.sub a{display:inline-block;padding-block:4px}}
-@media(max-width:374px){h1{font-size:28px}.prices dt{font-size:14px}.top .tel,.top nav{font-size:14px}}
-.typing .stick{display:none}
-
-.note{border:1px dashed currentColor;padding:12px 14px;font-size:15px;line-height:1.5;color:#e9c87f;max-width:68ch}
-.light .note{color:#74510b}.note b{font-weight:700}
-.clean .note,.clean .draft{display:none}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+@media(min-width:641px) and (max-width:899px){#p180 .stall .split{grid-template-columns:1.25fr .75fr}
+#p180 .stall img{aspect-ratio:3/4.4;object-position:50% 22%}
+}
+@media(max-width:767px){html{scroll-padding-top:118px}
+}
+@media(min-width:641px) and (max-width:899px){#p180 .hero .pic{height:300px}
+#p180 .hero .pic img{object-position:50% 36%}
+}
+@media(max-width:640px){#p180 .team .wrap{grid-template-columns:1fr}
+#p180 .person img{width:92px;height:108px}
+#p180 .trust ul{grid-template-columns:1fr 1fr;gap:16px 14px}
+#p180 .trust li{align-items:flex-start}
+#p180 .inc{columns:1}
+#p180 .app{grid-template-columns:130px 1fr;gap:16px}
+#p180 .scan table{font-size:16px}
+}
+@media(max-width:425px){#p180 .sub i{display:none}
+#p180 .sub a{display:inline-block;padding-block:4px}
+}
+@media(max-width:374px){#p180 h1{font-size:28px}
+#p180 .prices dt{font-size:14px}
+}
+.typing #p180 .stick{display:none}
+#p180 .note{border:1px dashed currentColor;padding:12px 14px;font-size:15px;line-height:1.5;color:#e9c87f;max-width:68ch}
+#p180 .light .note{color:#74510b}
+#p180 .note b{font-weight:700}
+.clean #p180 .note,.clean #p180 .draft{display:none}
+@media(prefers-reduced-motion:reduce){#p180,#p180 *{transition:none!important;animation:none!important}
+}
 </style>
+<style>body{background:#0a0b0a;-webkit-font-smoothing:antialiased}.navbar12_component{background-color:#0a0b0a}</style>
 </head>
 <body>
-<header class="top"><div class="wrap">
- <a href="https://www.magnoliafunctionalwellness.com/" aria-label="Magnolia Functional Wellness home"><img src="img/logo-384.png" alt="Magnolia Functional Wellness" width="600" height="278"></a>
- <nav aria-label="Page"><a class="wide" href="#visit">Your free visit</a><a href="#pricing">Pricing</a><a class="wide" href="#the-180-promise">The 180 Promise</a><a class="wide" href="#questions">Questions</a></nav>
- <a class="tel" href="tel:+18173290102" aria-label="Call (817) 329-0102">(817) 329-0102</a>
- <a class="btn" data-cta="header" href="https://www.optimantra.com/optimus/patient/patientaccess/practsNslotsNEW?sid=blljN2RZNnM5L3FIMUNwRmQ0c3Vpdz09&amp;unCryptedSid=1535568346&amp;pid=YUtwSGFMZzU3S1F0eDFvUlp5V0pYdz09&amp;lid=cno4NjQ4SGNlcGZZc3FTWWtIaE1NQT09&amp;addOnSids=">Book My Free First Visit</a>
-</div></header>
+<div class="page-wrapper"><div class="global-styles"><div class="style-overrides w-embed"><style>
+
+/* Ensure all elements inherit the color from its parent */
+a,
+.w-input,
+.w-select,
+.w-tab-link,
+.w-nav-link,
+.w-nav-brand,
+.w-dropdown-btn,
+.w-dropdown-toggle,
+.w-slider-arrow-left,
+.w-slider-arrow-right,
+.w-dropdown-link {
+  color: inherit;
+  text-decoration: inherit;
+  font-size: inherit;
+}
+
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+/* Prevent all click and hover interaction with an element */
+.pointer-events-off {
+	pointer-events: none;
+}
+
+/* Enables all click and hover interaction with an element */
+.pointer-events-on {
+  pointer-events: auto;
+}
+
+/* Create a class of .div-square which maintains a 1:1 dimension of a div */
+.div-square::after {
+	content: "";
+	display: block;
+	padding-bottom: 100%;
+}
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* Adds inline flex display */
+.display-inlineflex {
+  display: inline-flex;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+/* Remove default Webflow chevron from form select */
+select{
+  -webkit-appearance:none;
+}
+
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+/* Apply "..." at 100% width */
+.truncate-width { 
+		width: 100%; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
+/* Removes native scrollbar */
+.no-scrollbar {
+    -ms-overflow-style: none;
+    overflow: -moz-scrollbars-none; 
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.max-lines-4 {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+</style></div><div class="fonts w-embed"><style>@import url('https://fonts.googleapis.com/css?family=Playfair%20Display:700')</style>
+<style>@import url('https://fonts.googleapis.com/css?family=DM%20Sans:400,500')</style></div><div class="color-schemes w-embed"><style>
+.color-scheme-1 {}
+
+  .color-scheme-2 {
+    --color-scheme-1--text: var(--color-scheme-2--text);
+    --color-scheme-1--background: var(--color-scheme-2--background);
+    --color-scheme-1--foreground: var(--color-scheme-2--foreground);
+    --color-scheme-1--border: var(--color-scheme-2--border);
+    --color-scheme-1--accent: var(--color-scheme-2--accent);
+  }
+
+
+  .color-scheme-3 {
+    --color-scheme-1--text: var(--color-scheme-3--text);
+    --color-scheme-1--background: var(--color-scheme-3--background);
+    --color-scheme-1--foreground: var(--color-scheme-3--foreground);
+    --color-scheme-1--border: var(--color-scheme-3--border);
+    --color-scheme-1--accent: var(--color-scheme-3--accent);
+  }
+
+
+  .color-scheme-4 {
+    --color-scheme-1--text: var(--color-scheme-4--text);
+    --color-scheme-1--background: var(--color-scheme-4--background);
+    --color-scheme-1--foreground: var(--color-scheme-4--foreground);
+    --color-scheme-1--border: var(--color-scheme-4--border);
+    --color-scheme-1--accent: var(--color-scheme-4--accent);
+  }
+
+
+  .color-scheme-5 {
+    --color-scheme-1--text: var(--color-scheme-5--text);
+    --color-scheme-1--background: var(--color-scheme-5--background);
+    --color-scheme-1--foreground: var(--color-scheme-5--foreground);
+    --color-scheme-1--border: var(--color-scheme-5--border);
+    --color-scheme-1--accent: var(--color-scheme-5--accent);
+  }
+
+  
+
+.w-slider-dot {
+  background-color: var(--color-scheme-1--text);
+  opacity: 0.20;
+}
+
+.w-slider-dot.w-active {
+  background-color: var(--color-scheme-1--text);
+  opacity: 1;
+}
+
+/* Override .w-slider-nav-invert styles */
+.w-slider-nav-invert .w-slider-dot {
+  background-color: var(--color-scheme-1--text) !important;
+  opacity: 0.20 !important;
+}
+
+.w-slider-nav-invert .w-slider-dot.w-active {
+  background-color: var(--color-scheme-1--text) !important;
+  opacity: 1 !important;
+}
+
+</style></div></div><section class="banner10_component"><div class="padding-global"><div class="banner10_content-wrapper"><div class="banner10_content"><a href="tel:817-329-0102" class="w-inline-block"><div>817-329-0102</div></a><a href="https://www.optimantra.com/optimus/patient/patientaccess/modalities?pid=YUtwSGFMZzU3S1F0eDFvUlp5V0pYdz09&amp;lid=cno4NjQ4SGNlcGZZc3FTWWtIaE1NQT09" class="w-inline-block"><div>Book Now</div></a></div></div></div></section><div data-animation="default" class="navbar12_component w-nav" data-easing2="ease" fs-scrolldisable-element="smart-nav" data-easing="ease" data-collapse="medium" data-w-id="1daf3555-2818-208e-51a0-bd9c3e6a791a" role="banner" data-duration="400"><div class="navbar12_container"><a href="https://www.magnoliafunctionalwellness.com/" class="navbar12_logo-link w-nav-brand"><img src="img/logo-384.png" loading="eager" alt="Magnolia Functional Wellness" class="navbar22_logo"/></a><nav role="navigation" class="navbar12_menu is-page-height-tablet w-nav-menu"><div class="navbar22_link-wrapper"><a href="https://www.magnoliafunctionalwellness.com/" class="navbar-link w-inline-block"><div>Home</div></a><a href="https://www.magnoliafunctionalwellness.com/about-us" class="navbar-link w-inline-block"><div>About</div></a><div data-delay="2000" data-hover="true" data-w-id="1daf3555-2818-208e-51a0-bd9c3e6a7926" class="navbar22_menu-dropdown w-dropdown"><div class="navbar22_dropdwn-toggle w-dropdown-toggle"><div class="text-block-2">Treatments</div><div class="dropdown-chevron w-embed"><svg width=" 100%" height=" 100%" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M2.55806 6.29544C2.46043 6.19781 2.46043 6.03952 2.55806 5.94189L3.44195 5.058C3.53958 4.96037 3.69787 4.96037 3.7955 5.058L8.00001 9.26251L12.2045 5.058C12.3021 4.96037 12.4604 4.96037 12.5581 5.058L13.4419 5.94189C13.5396 6.03952 13.5396 6.19781 13.4419 6.29544L8.17678 11.5606C8.07915 11.6582 7.92086 11.6582 7.82323 11.5606L2.55806 6.29544Z" fill="currentColor"/>
+</svg></div></div><nav class="navbar22_dropdown-list w-dropdown-list"><div class="mega-grid-nav"><div class="column-wrap"><div class="big-nav-heading">Weight Loss</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/medical-weight-loss-southlake-tx" class="navbar22_link w-inline-block"><div>Medical Weight Loss</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/semaglutide" class="navbar22_link w-inline-block"><div>Semaglutide</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/tirzepatide" class="navbar22_link w-inline-block"><div>Tirzepatide</div></a></div></div></div></div><div class="column-wrap"><div class="big-nav-heading">Hormone Optimization</div><div class="service-wrap"><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/testosterone-replacement-therapy-trt" class="navbar22_link w-inline-block"><div>Testosterone Replacement Therapy (TRT)</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/womens-hormone-replacement-therapy-southlake" class="navbar22_link w-inline-block"><div>Women&#x27;s Hormone Replacement Therapy</div></a></div></div></div></div></div><div class="column-wrap"><div class="big-nav-heading">Regenerative Medicine</div><div class="service-wrap"><div class="smaller-service-heading">Sexual health</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/the-p-shot-southlake-tx" class="navbar22_link w-inline-block"><div>The P-Shot</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/oxytocin" class="navbar22_link w-inline-block"><div>Oxytocin</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/sildenafil-viagra-tadalafil-cialis-southlake-tx" class="navbar22_link w-inline-block"><div>Sildenafil &amp; Tadalafil </div></a></div></div></div></div><div class="service-wrap"><div class="smaller-service-heading">hair restoration</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/prp-hair-restoration-southlake-tx" class="navbar22_link w-inline-block"><div>PRP Hair Restoration</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/keralase-laser-hair" class="navbar22_link w-inline-block"><div>Keralase Laser Hair Restoration</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/hydrafacial-keravive" class="navbar22_link w-inline-block"><div>Hydrafacial Keravive</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/hair-loss-medications-southlake-tx" class="navbar22_link w-inline-block"><div>Hair Loss Medications</div></a></div></div></div></div><div class="service-wrap"><div class="smaller-service-heading">Regenerative Therapies</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/softwave-shockwave-therapy" class="navbar22_link w-inline-block"><div>Softwave Shockwave Therapy</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/orthobiologics-in-southlake-tx" class="navbar22_link w-inline-block"><div>Orthobiologics</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/prp-injections-southlake-tx" class="navbar22_link w-inline-block"><div>PRP Injections</div></a></div></div></div></div></div><div class="column-wrap"><div class="big-nav-heading">Aesthetics</div><div class="service-wrap"><div class="smaller-service-heading">SKIN Treatments</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/laser-hair-removal" class="navbar22_link w-inline-block"><div>Laser Hair Removal</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/skin-resurfacing" class="navbar22_link w-inline-block"><div>Skin Resurfacing</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/microneedling" class="navbar22_link w-inline-block"><div>Microneedling</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/ipl-photofacial" class="navbar22_link w-inline-block"><div>IPL Photofacial</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/chemical-peels" class="navbar22_link w-inline-block"><div>Chemical Peels</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/acne-treatment" class="navbar22_link w-inline-block"><div>Acne Treatment</div></a></div></div></div></div><div class="service-wrap"><div class="smaller-service-heading">facials</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/glo2facial-southlake-tx" class="navbar22_link w-inline-block"><div>Glo2Facial</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/custom-facial" class="navbar22_link w-inline-block"><div>Custom Facial</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/fire-and-ice-facial" class="navbar22_link w-inline-block"><div>Fire and Ice Facial</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/hydrafacial" class="navbar22_link w-inline-block"><div>Hydrafacial</div></a></div></div></div></div><div class="service-wrap"><div class="smaller-service-heading">injectables</div><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/dermal-fillers" class="navbar22_link w-inline-block"><div>Dermal Fillers</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/botox" class="navbar22_link w-inline-block"><div>Botox</div></a></div></div></div></div></div><div class="column-wrap"><div class="big-nav-heading">Anti-Aging</div><div class="flex-down"><div class="w-dyn-list"><div role="list" class="w-dyn-items"><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/iv-hydration-therapy-southlake-tx" class="navbar22_link w-inline-block"><div>IV Hydration Therapy</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/peptide-therapy-southlake-tx" class="navbar22_link w-inline-block"><div>Peptide Therapy</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/iron-infusions-southlake-tx" class="navbar22_link w-inline-block"><div>IV Iron Infusions</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/longevity-medicine-and-geroprotective-medications" class="navbar22_link w-inline-block"><div>Longevity Medicine and Geroprotective Medications</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/red-light-therapy" class="navbar22_link w-inline-block"><div>Red Light Therapy</div></a></div><div role="listitem" class="w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services/nad-therapy" class="navbar22_link w-inline-block"><div>NAD+ Therapy</div></a></div></div></div><div class="hide-mobile"><div>Phone: 817-329-0102</div><div>Email: hello@magnoliafunctionalwellness.com</div><div>Address: 2111 Kirkwood Blvd, Suite 110, Southlake, TX 76092</div><div class="w-layout-grid grid-socials"><a href="https://www.facebook.com/magnoliafunctionalwellness/" target="_blank" class="social-wrap w-inline-block"><img src="img/site-icon.svg" loading="lazy" alt="Facebook" class="social-size-icon"/></a><a href="https://www.instagram.com/magnoliafunctionalwellness/" target="_blank" class="social-wrap w-inline-block"><img src="img/site-IG-Icon.svg" loading="lazy" alt="Instagram" class="social-size-icon"/></a><a href="https://www.youtube.com/@MagnoliaFunctionalWellness" target="_blank" class="social-wrap w-inline-block"><img src="img/site-Youtube.svg" loading="lazy" alt="YouTube" class="social-size-icon"/></a></div></div></div></div></div></nav></div><a href="#top" aria-current="page" class="navbar-link mfw-nav-p180 w-inline-block w--current"><div>Project 180</div></a><a href="https://www.magnoliafunctionalwellness.com/blog-posts" class="navbar-link w-inline-block"><div>Blog</div></a><a href="https://www.magnoliafunctionalwellness.com/contact-us" class="navbar-link w-inline-block"><div>Contact</div></a><a href="https://www.magnoliafunctionalwellness.com/reviews" class="navbar-link w-inline-block"><div>Reviews</div></a><a href="https://www.magnoliafunctionalwellness.com/membership" class="navbar-link w-inline-block"><div>Memberships</div></a></div><div class="navbar12_menu-buttons"><a href="https://www.optimantra.com/optimus/patient/patientaccess/modalities?pid=YUtwSGFMZzU3S1F0eDFvUlp5V0pYdz09&amp;lid=cno4NjQ4SGNlcGZZc3FTWWtIaE1NQT09" target="_blank" class="button is-secondary is-alternate is-nav w-button">Book Now</a></div></nav><div class="navbar12_menu-button w-nav-button"><div class="menu-icon1"><div class="menu-icon1_line-top"></div><div class="menu-icon1_line-middle"><div class="menu-icon1_line-middle-inner"></div></div><div class="menu-icon1_line-bottom"></div></div></div></div></div>
+<div id="p180">
 <main>
 
 <section class="hero" id="top"><div class="grid">
@@ -742,7 +1045,12 @@ footer p+p{margin-top:6px}footer a,.top .tel{display:inline-block;padding-block:
  <a class="btn" data-cta="pricing" href="https://www.optimantra.com/optimus/patient/patientaccess/practsNslotsNEW?sid=blljN2RZNnM5L3FIMUNwRmQ0c3Vpdz09&amp;unCryptedSid=1535568346&amp;pid=YUtwSGFMZzU3S1F0eDFvUlp5V0pYdz09&amp;lid=cno4NjQ4SGNlcGZZc3FTWWtIaE1NQT09&amp;addOnSids=">Book My Free First Visit</a>
  <p class="disc">Medication is prescribed only when medically appropriate. Compounded medications are not <span style="white-space:nowrap">FDA-approved.</span></p>
 </div></section>
-<style>.cmp{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums lining-nums}.cmp th,.cmp td{border-top:1px solid var(--line-l);padding:9px 0 9px 10px;text-align:right;font-weight:400}.cmp th:first-child{text-align:left;padding-left:0}.cmp thead th{border:0;font-size:14px}.cmp .tot>*{font-weight:700}</style>
+<style>#p180 .cmp{width:100%;border-collapse:collapse;font-size:16px;font-variant-numeric:tabular-nums lining-nums}
+#p180 .cmp th,#p180 .cmp td{border-top:1px solid var(--line-l);padding:9px 0 9px 10px;text-align:right;font-weight:400}
+#p180 .cmp th:first-child{text-align:left;padding-left:0}
+#p180 .cmp thead th{border:0;font-size:14px}
+#p180 .cmp .tot>*{font-weight:700}
+</style>
 
 <section class="promise" id="the-180-promise"><div class="wrap">
  <div class="split">
@@ -809,20 +1117,28 @@ footer p+p{margin-top:6px}footer a,.top .tel{display:inline-block;padding-block:
 </div></section>
 </main>
 
-<footer><div class="wrap">
- <div><p>Magnolia Functional Wellness</p><p>2111 Kirkwood Blvd, Suite 110, Southlake, TX 76092</p><p><a href="tel:+18173290102">(817) 329-0102</a></p><p>Medically reviewed by Dr. Farhan Abdullah, DO. Individual results vary.</p></div>
+<div class="end"><div class="wrap">
+ <div><p>Medically reviewed by Dr. Farhan Abdullah, DO. Individual results vary.</p></div>
  <div><p>Draft for feedback. Please don’t book through this copy.</p></div>
-</div></footer>
+</div></div>
 <div class="stick" id="stick"><a class="btn" data-cta="sticky-bar" href="https://www.optimantra.com/optimus/patient/patientaccess/practsNslotsNEW?sid=blljN2RZNnM5L3FIMUNwRmQ0c3Vpdz09&amp;unCryptedSid=1535568346&amp;pid=YUtwSGFMZzU3S1F0eDFvUlp5V0pYdz09&amp;lid=cno4NjQ4SGNlcGZZc3FTWWtIaE1NQT09&amp;addOnSids=">Book My Free First Visit</a></div>
-
+</div>
+<footer class="_22px-padding"><div class="footer16_component color-scheme-1"><div class="padding-global"><div class="container-large"><div class="padding-vertical padding-footer"><div class="padding-bottom padding-large"><div class="w-layout-grid footer16_top-wrapper"><div class="footer16_left-wrapper"><div class="flex-footer-data-wrap"><div class="w-layout-grid grid-socials"><a href="https://www.facebook.com/magnoliafunctionalwellness/" target="_blank" class="social-wrap w-inline-block"><img src="img/site-icon.svg" loading="lazy" alt="Facebook" class="social-size-icon"/></a><a href="https://www.instagram.com/magnoliafunctionalwellness/" target="_blank" class="social-wrap w-inline-block"><img src="img/site-IG-Icon.svg" loading="lazy" alt="Instagram" class="social-size-icon"/></a><a href="https://www.youtube.com/@MagnoliaFunctionalWellness" target="_blank" class="social-wrap w-inline-block"><img src="img/site-Youtube.svg" loading="lazy" alt="YouTube" class="social-size-icon"/></a><div class="w-embed"><a href="https://www.legitscript.com/websites/?checker_keywords=magnoliafunctionalwellness.com" target="_blank" title="Verify LegitScript Approval for www.magnoliafunctionalwellness.com">
+  <img src="img/site-48410917.png" alt="Verify Approval for www.magnoliafunctionalwellness.com" width="73" height="79" />
+</a></div></div><div><div class="text-size-12px">Phone: 817-329-0102</div><div class="text-size-12px">Email: hello@magnoliafunctionalwellness.com</div><div class="text-size-12px">Address: 2111 Kirkwood Blvd, Suite 110, Southlake, TX 76092</div></div></div><div class="margin-bottom margin-small"><div class="text-size-12px">Join our newsletter to stay up to date on features and releases.</div></div><div class="footer16_form-block w-form"><div id="wf-form-Footer-Email-Form" name="wf-form-Footer-Email-Form" data-name="Footer Email Form" class="footer16_form" data-wf-page-id="6ae6c76f38f067718dfeabb1" data-wf-element-id="21c2768f-be8b-7ffd-6ed5-f4fbdadb98a0"><input class="form_input w-input" maxlength="256" name="Email" data-name="Email" placeholder="Enter your email" type="email" id="Email" required=""/><input type="button" data-wait="Please wait..." class="button is-orange w-button" value="Subscribe"/></div><div class="form_message-success-wrapper is-alternate w-form-done"><div class="form_message-success"><div>Thank you! Your submission has been received!</div></div></div><div class="form_message-error-wrapper is-alternate w-form-fail"><div class="form_message-error"><div>Oops! Something went wrong while submitting the form.</div></div></div></div></div><div class="w-layout-grid footer16_menu-wrapper"><div class="footer16_link-column"><div class="margin-bottom margin-xsmall"><div class="text-style-footer-title">Sitemap</div></div><div class="footer16_link-list"><a href="https://www.magnoliafunctionalwellness.com/" class="footer16_link">Home</a><a href="https://www.magnoliafunctionalwellness.com/project-180" aria-current="page" class="footer16_link w--current">Project 180 Weight Loss</a><a href="https://www.magnoliafunctionalwellness.com/treatments" class="footer16_link">Treatments</a><a href="https://www.magnoliafunctionalwellness.com/about-us" class="footer16_link">About Magnolia</a><a href="https://www.magnoliafunctionalwellness.com/contact-us" class="footer16_link">Contact</a><a href="https://www.magnoliafunctionalwellness.com/financing" class="footer16_link">Financing</a><a href="https://www.magnoliafunctionalwellness.com/reviews" class="footer16_link">Reviews</a><a href="https://www.magnoliafunctionalwellness.com/guides" class="footer16_link">Patient Guides</a></div></div><div class="footer16_link-column"><div class="margin-bottom margin-xsmall"><div class="text-style-footer-title">Hours</div></div><div class="footer16_link-list"><div class="footer16_link">Monday: 9:00 AM - 5:00 PM</div><div class="footer16_link">Tuesday: 9:00 AM - 5:00 PM</div><div class="footer16_link">Wednesday: 9:00 AM - 5:00 PM</div><div class="footer16_link">Thursday: 9:00 AM - 5:00 PM</div><div class="footer16_link">Friday: 9:00 AM - 2:00 PM</div><div class="footer16_link">Saturday: 10:00 AM - 2:00 PM</div><div class="footer16_link">Sunday: CLOSED</div></div></div><div class="footer16_link-column"><div class="margin-bottom margin-xsmall"><div class="text-style-footer-title">Services</div></div><div class="w-dyn-list"><div role="list" class="footer16_link-list w-dyn-items"><div role="listitem" class="collection-item w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services-categories/anti-aging" class="footer16_link">Anti Aging</a></div><div role="listitem" class="collection-item w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services-categories/weight-loss" class="footer16_link">Weight Loss</a></div><div role="listitem" class="collection-item w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services-categories/hormone-optimization" class="footer16_link">Hormone Optimization</a></div><div role="listitem" class="collection-item w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services-categories/regenerative-medicine" class="footer16_link">Regenerative Medicine</a></div><div role="listitem" class="collection-item w-dyn-item"><a href="https://www.magnoliafunctionalwellness.com/services-categories/aesthetics" class="footer16_link">Aesthetics</a></div></div></div></div></div></div></div><div class="padding-bottom padding-large"><div class="footer16_image-wrapper"><img alt="Magnolia Functional Wellness logo" src="img/site-Magnolia-Logo-Footer.png" loading="lazy" class="footer16_image"/></div></div><div class="divider-horizontal"></div><div class="padding-top padding-medium"><div class="footer16_bottom-wrapper"><div class="footer16_credit-text">© 2026 MAGNOLIA FUNCTIONAl WELLNESS. All rights reserved.</div><div class="w-layout-grid footer16_legal-list"><a href="https://www.magnoliafunctionalwellness.com/legal/privacy-policy" class="footer16_legal-link">Privacy Policy</a><a href="https://www.magnoliafunctionalwellness.com/legal/terms-of-service" class="footer16_legal-link">Terms of Service</a></div></div></div></div></div></div></div></footer></div>
+<script src="site/jquery.js"></script>
+<script src="site/webflow.js"></script>
+<script src="site/lenis.js"></script>
+<script>if(window.Lenis&&!matchMedia("(prefers-reduced-motion: reduce)").matches){const l=new Lenis({smoothWheel:true,smoothTouch:false,lerp:.08,wheelMultiplier:1,normalizeWheel:true});const f=t=>{l.raf(t);requestAnimationFrame(f)};requestAnimationFrame(f);window.lenis=l}</script>
 <script>{
- const $=s=>document.querySelector(s),bar=$('#stick'),seen={hero:true,end:false};
- const paint=()=>bar.classList.toggle('on',!seen.hero&&!seen.end);
- const io=new IntersectionObserver(es=>{for(const e of es){if(e.target.id==='heroBtn')seen.hero=e.isIntersecting||e.boundingClientRect.top>0;else seen.end=e.isIntersecting}paint()});
- io.observe($('#heroBtn'));io.observe($('#endBtn'));
- 
- 
- document.querySelector('a[href="#how-much"]').onclick=()=>{document.getElementById('how-much').open=true};
+ // in-page links: work with the site's smooth-scroll script, and without it
+ window.p180go=id=>{const t=document.getElementById(id);if(!t)return false;if(id==='how-much')t.open=true;
+  if(window.lenis)window.lenis.scrollTo(t,{offset:-parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)});else t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  history.replaceState(null,'','#'+id);if(!t.matches('a,button,summary'))t.tabIndex=-1;t.focus({preventScroll:true});return true};
+ document.querySelector('#p180').addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&p180go(a.hash.slice(1))){e.preventDefault();e.stopPropagation()}}); // the site's own script would otherwise scroll these too
+ const $=s=>document.querySelector(s),bar=$('#stick'),hero=$('#heroBtn'),end=$('#endBtn');let q=0;
+ const paint=()=>{q=0;bar.classList.toggle('on',hero.getBoundingClientRect().bottom<0&&end.getBoundingClientRect().top>innerHeight)};
+ const ask=()=>{q=q||requestAnimationFrame(paint)};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);paint();
  $('[data-chat]').onclick=()=>{$('[data-chatnote]').textContent='On the live page, this opens our chat.'};
 }</script>
 </body>

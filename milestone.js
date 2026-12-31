@@ -89,6 +89,7 @@ customElements.define('p180-milestone',class extends HTMLElement{
    move();return ok&&r};
   const say=()=>{const r=draw();$('live').textContent=r?`At ${(+p.value).toFixed(1)} percent: illustrated weight ${show(r.now)}, ${show(r.lost)} lost. First 5% milestone ${show(r.goal)}.`:''};
   w.addEventListener('change',say);p.addEventListener('change',say);
+  $('y').addEventListener('click',e=>{if(e.target.closest('a')&&window.p180go&&window.p180go('eligibility'))e.preventDefault()});
   const type=on=>()=>document.body.classList.toggle('typing',on);w.addEventListener('focus',type(true));w.addEventListener('blur',type(false));
   $('go').onclick=()=>{p.value=5;say()};$('re').onclick=()=>{w.value='200';p.value=0;say()};
   draw();
