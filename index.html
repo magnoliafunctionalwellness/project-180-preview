@@ -207,7 +207,7 @@
      "name": "I’ve lost weight before and gained it back. What’s different here?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We plan for it. Regaining weight is common, because the body pushes back after weight loss. Your monthly visits and scans help us catch a change early, and maintenance planning is part of your membership from the start. For many people, staying on medication is part of keeping weight off."
+      "text": "We plan for it. Regaining weight is common, because the body pushes back after weight loss. Your monthly visits and scans help us catch a change early, and maintenance planning is part of your membership from the start. Between visits, Olina’s short lessons help you recognize eating patterns and practice changes you can use in everyday life. For many people, staying on medication is part of keeping weight off."
      }
     },
     {
@@ -411,16 +411,66 @@ html{scroll-padding-top:88px;-webkit-text-size-adjust:100%}
 #p180 .fine{font-size:14px;line-height:1.5;color:var(--mute-d);margin-top:12px}
 #p180 .light .fine{color:var(--mute-l)}
 #p180 .scan .txt>*+*{margin-top:18px}
-#p180 .olina .split{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);align-items:center}
-#p180 .olina .txt>*+*{margin-top:18px}
-#p180 .olina .txt h2{font-size:clamp(30px,2.9vw,42px)}
+#p180 .trust a{color:inherit;text-underline-offset:4px;padding-block:10px}
+#p180 .olg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);grid-template-rows:auto 1fr;column-gap:clamp(28px,6vw,96px)}
+#p180 .olina .story>*+*{margin-top:18px}
+#p180 .olina h2{font-size:clamp(30px,2.9vw,42px)}
 #p180 .olina .tag{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.09em;font-weight:600;color:var(--gold-lt)}
 #p180 .olina .tag img{width:46px;height:46px;border-radius:11px;flex:none}
-#p180 .olina .txt .big{font-size:20px;line-height:1.5}
-#p180 .olina .txt .soft{color:var(--mute-d)}
-#p180 .screens{display:grid;grid-template-columns:repeat(2,minmax(0,330px));gap:28px;justify-content:end;align-items:end}
-#p180 .screens img{width:100%;border:1px solid var(--line-d);border-radius:22px}
-#p180 .screens figcaption{grid-column:1/-1;font-size:14px;color:var(--mute-d);margin-top:-14px}
+#p180 .olina .ask{font-size:21px;line-height:1.35}
+#p180 .lesson{border-block:1px solid var(--line-d);padding:18px 0 6px}
+#p180 .lesson h3{font-size:21px;line-height:1.3;margin-bottom:2px}
+#p180 .lesson details{border:0}
+#p180 .lesson summary{display:inline-flex;align-items:center;min-height:48px;list-style:none;cursor:pointer;font-weight:600;color:var(--gold-lt);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+#p180 .lesson summary::-webkit-details-marker,#p180 .olr summary::-webkit-details-marker{display:none}
+#p180 .lesson .open,#p180 .lesson [open] .shut{display:none}
+#p180 .lesson [open] .open{display:inline}
+#p180 .deck{list-style:none;margin:6px 0 0;padding:0}
+#p180 .deck li{padding-left:0;margin-left:0}
+#p180 .deck>li{padding-block:12px;color:inherit}
+#p180 .deck h4{font:600 19px/1.4 inherit;font-family:inherit;margin-bottom:8px}
+#p180 .deck .hint{font-size:14.5px;color:var(--mute-d);margin-bottom:10px}
+#p180 .deck textarea+.hint{margin-top:8px}
+#p180 .deck ul{margin:0;padding:0 0 0 20px}
+#p180 .deck ul li{color:inherit;margin-block:6px}
+#p180 .deck textarea{display:block;width:100%;margin-top:12px;padding:12px 14px;font:inherit;font-size:16px;color:inherit;background:var(--coal);border:1px solid #7d7768;border-radius:6px;resize:vertical}
+#p180 .deck .fb{margin-top:12px;color:var(--mute-d)}
+#p180 .deck.on .opts{list-style:none;padding:0;display:grid;gap:9px}
+#p180 .deck.on .opts li{margin:0}
+#p180 .deck .opts button{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:50px;padding:11px 16px;font:inherit;text-align:left;color:inherit;background:var(--coal);border:1px solid #7d7768;border-radius:6px;cursor:pointer}
+#p180 .deck .opts button[aria-pressed=true],#p180 .deck .opts .right{border-color:var(--gold-lt);background:#2a2416}
+#p180 .deck .opts .right::after,#p180 .deck .opts [data-multi-on]::after{content:"✓";color:var(--gold-lt)}
+#p180 .deck .opts button.wrong{border-color:#d9806a;background:#2a1814}
+#p180 .deck .opts button.wrong::after{content:"✕";color:#e59a86}
+#p180 .deck.on>li{min-height:190px}
+#p180 .dnav{display:flex;align-items:center;gap:20px;padding:8px 0 12px}
+#p180 .dnav span{margin-left:auto;font-size:14.5px;color:var(--mute-d)}
+#p180 .dnav button{min-height:48px;margin:0;padding:8px 0;font:inherit;line-height:1.2;font-weight:600;color:var(--cream);background:none;border:0;text-decoration:underline;text-underline-offset:5px;cursor:pointer}
+#p180 .dnav .nx{padding:8px 22px;border:1px solid var(--gold-lt);border-radius:4px;text-decoration:none}
+#p180 .dnav button:disabled{opacity:.5;cursor:default}
+#p180 .stage{grid-column:2;grid-row:1/3;position:sticky;top:120px;align-self:start;width:min(100%,370px);justify-self:end}
+#p180 .stage img,#p180 .olr img{display:block;width:100%;height:auto;border:1px solid var(--line-d);border-radius:22px}
+#p180 .stage figcaption,#p180 .olr figcaption{font-size:14px;color:var(--mute-d);margin-top:10px}
+#p180 .rows{margin-top:26px}
+#p180 .olr{border:0;border-top:1px solid var(--line-d)}
+#p180 .olr summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:10px 0;list-style:none;cursor:pointer;font-weight:600;font-size:18px}
+#p180 .olr>div{padding:6px 0 12px}
+#p180 .olr figure{max-width:300px;margin:16px 0 0}
+#p180 .olback{display:inline-block;padding-block:11px;color:var(--gold-lt);text-underline-offset:5px}
+#p180 .incl29{border-top:1px solid var(--line-d);padding-top:18px;color:var(--mute-d)}
+@media(min-width:641px){#p180 .olina.js .olr figure{display:none}
+}
+@media(max-width:640px){#p180 .olg{grid-template-columns:1fr}
+#p180 .olina .story>*+*{margin-top:14px}
+#p180 .olina h2{font-size:28px}
+#p180 .olina .tag{font-size:12px;letter-spacing:.05em}
+#p180 .olina .ask{font-size:19px}
+#p180 .stage{grid-column:1;grid-row:auto;position:static;width:264px;justify-self:center;margin-top:24px}
+#p180 .stage figcaption{text-align:center}
+#p180 .rows{margin-top:18px}
+#p180 .olr figure{max-width:264px;margin-inline:auto}
+#p180 .olr figcaption{text-align:center}
+}
 #p180 .also{padding-block:clamp(36px,4vw,56px)}
 #p180 .also .wrap{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
 #p180 .also .wrap>img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px}
@@ -484,12 +534,7 @@ html{scroll-padding-bottom:90px;scroll-padding-top:88px}
 #p180 .sub{margin-top:8px;font-size:14px}
 #p180 .sub i{margin:0 2px}
 #p180 .disc{margin-top:6px}
-#p180 .split,#p180 .faq .split,#p180 .stall .split,#p180 .olina .split{grid-template-columns:1fr}
-#p180 .olina .tag{font-size:12px;letter-spacing:.05em}
-#p180 .olina .txt .big{font-size:18px}
-#p180 .screens{grid-template-columns:minmax(0,300px);justify-content:center}
-#p180 .screens .two2{display:none}
-#p180 .screens figcaption{text-align:center}
+#p180 .split,#p180 .faq .split,#p180 .stall .split{grid-template-columns:1fr}
 #p180 .trust ul{grid-template-columns:repeat(3,minmax(0,1fr))}
 #p180 .stall img{aspect-ratio:4/3;object-position:50% 14%}
 #p180 .slim{display:block}
@@ -505,14 +550,10 @@ html{scroll-padding-bottom:90px;scroll-padding-top:88px}
 @media(min-width:641px) and (max-width:899px){#p180 .stall .split{grid-template-columns:1.25fr .75fr}
 #p180 .stall img{aspect-ratio:3/4.4;object-position:50% 22%}
 }
-@media(min-width:641px) and (max-width:899px){#p180 .olina .split{grid-template-columns:1.2fr .8fr}
-#p180 .also .wrap{grid-template-columns:.7fr 1fr;align-items:start}
+@media(min-width:641px) and (max-width:899px){#p180 .also .wrap{grid-template-columns:.7fr 1fr;align-items:start}
 #p180 .also .pair{grid-template-columns:1fr}
 }
-@media(max-width:640px){#p180 .olina .split{gap:26px}
-#p180 .olina .txt>*+*{margin-top:14px}
-#p180 .olina .txt h2{font-size:28px}
-#p180 .also .wrap{grid-template-columns:1fr}
+@media(max-width:640px){#p180 .also .wrap{grid-template-columns:1fr}
 #p180 .also .wrap>img{aspect-ratio:16/9}
 }
 @media(max-width:767px){html{scroll-padding-top:118px}
@@ -851,7 +892,7 @@ margin: 0rem !important;
 
 <section class="trust" aria-label="What sets our care apart"><ul class="wrap">
  <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v5a4.5 4.5 0 0 0 9 0V3M4.5 3H7M14 3h2.500M10.500 12.500V16a4.500 4.500 0 0 0 9 0v-2"/><circle cx="19.500" cy="12" r="2"/></svg><span>Board-certified, physician-led care</span></li>
- <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2"/><path d="M10.500 18.500h3M10 9.500l1.500 1.500 3-3"/></svg><span>Olina Premium included</span></li>
+ <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2"/><path d="M10.500 18.500h3M10 9.500l1.500 1.500 3-3"/></svg><span><a href="#olina">Daily lessons in Olina.</a></span></li>
  <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.200"/><path d="M8 21v-6l-1-4.500h10L16 15v6M3 8V4h4M21 8V4h-4M3 17v4h3M21 17v4h-3"/></svg><span>Monthly body composition scans</span></li>
  <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v14.500a3 3 0 0 0 6 0V3M7.500 3h9M9 12h6"/></svg><span>In-house lab draws</span></li>
  <li><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3h4v3h-4zM8.500 6h7v3l1 2v10h-9V11l1-2zM12 13v5M9.500 15.500h5"/></svg><span>Medication included when prescribed</span></li>
@@ -898,7 +939,7 @@ margin: 0rem !important;
  <h2>Your first 180 days, and what comes next</h2>
  <ol class="time">
   <li><h3>Day 1</h3><p>Meet your clinician, review your goals, and get your first body composition scan.</p></li>
-  <li><h3>Days 2 to 30</h3><p>Complete any remaining lab work, review your results, and discuss treatment, nutrition, and activity.</p></li>
+  <li><h3>Days 2 to 30</h3><p>Finish any remaining labs, review your results, and try your first Olina lesson. Pick one habit to practice this week.</p></li>
   <li><h3>Days 31 to 90</h3><p>Compare monthly scans, talk through side effects, and adjust your plan together.</p></li>
   <li><h3>Days 91 to 150</h3><p>If progress slows, review what’s changed and decide what to try next.</p></li>
   <li><h3>Days 151 to 180</h3><p>See how far you’ve come, set your next goal, and decide whether ongoing medication makes sense for you.</p></li>
@@ -918,19 +959,46 @@ margin: 0rem !important;
  </div>
 </div></section>
 
-<section class="olina" id="olina"><div class="wrap split">
- <div class="txt">
-  <p class="tag"><img src="img/olina-icon-128.webp" width="128" height="128" loading="lazy" alt="">OLINA PREMIUM · INCLUDED IN BOTH PLANS</p>
-  <h2>Meet Olina, Magnolia’s <span class="nw">GLP-1</span> app for the days between visits.</h2>
-  <p class="big">Not sure how much protein is on your plate? Snap a photo. Olina estimates it, and you confirm it before it counts toward your day.</p>
-  <p class="soft">Out to dinner and wondering what to order? Photograph the menu, and Olina suggests three options based on your protein and calorie goals.</p>
-  <p class="soft">Our team built Olina for Project 180 patients. Find a workout that fits your schedule and equipment, and follow your weight, body composition, and lab results over time.</p>
+<section class="olina" id="olina"><div class="wrap olg">
+ <div class="txt story">
+  <p class="tag"><img src="img/olina-icon-128.webp" width="128" height="128" loading="lazy" alt=""><span>OLINA PREMIUM · INCLUDED IN BOTH <span class="nw">PROJECT 180</span> PLANS</span></p>
+  <h2>We built Olina for the other 29 days.</h2>
+  <p>At Magnolia, we make a plan together each month. Our <span class="nw">GLP-1</span> app helps you put it into practice.</p>
+  <p class="ask"><strong>Why do I reach for a snack every afternoon at three?</strong></p>
+  <p>Maybe lunch was rushed. Maybe it’s the first quiet moment you’ve had all day. Olina’s short daily lessons help you explore your relationship with food, notice your own patterns, and try small changes that fit your life.</p>
+  <div class="lesson" id="olina-lesson">
+   <h3>Telling real hunger from habit and emotion</h3>
+   <details><summary><span class="shut">Try a sample lesson</span><span class="open">Close the lesson</span></summary>
+    <ol class="deck">
+     <li data-card><p>A lot of eating has little to do with physical hunger. With the food noise quieter, you can finally see when you are eating out of habit or emotion.</p></li>
+     <li data-card><h4>Three things we call hunger</h4><p>Physical hunger builds slowly and almost any food will do. Habit hunger shows up on cue, like the drive home or three in the afternoon. Emotional hunger comes on fast and wants one specific comfort food.</p></li>
+     <li data-card><h4>You suddenly want one specific comfort food after a hard call. Which kind of hunger is that?</h4><ul class="opts" data-answer="1"><li>Physical hunger</li><li>Emotional hunger</li><li>Habit hunger</li></ul><p class="fb" role="status">Emotional hunger comes on fast, wants a specific food, and is usually about changing how you feel.</p></li>
+     <li data-card><p>On a <span class="nw">GLP-1</span>, physical hunger gets much quieter. That makes the other two easier to notice. Once the reach for a snack is obvious, you can work with it.</p></li>
+     <li data-card><h4>When does food call to you most, even when your body is fine?</h4><p class="hint">Pick any that apply.</p><ul class="opts" data-multi><li>The drive home</li><li>Three in the afternoon</li><li>On the couch with a show</li><li>After a stressful moment</li></ul><p class="fb" role="status">Naming the moment is the first step to changing the pattern. You are not forbidding the food, you are giving yourself a choice.</p></li>
+     <li data-card><h4>A ten-second check</h4><p>Before you eat, pause and ask one question. Am I physically hungry, or am I feeling something? If only one specific food will do, it is probably emotional.</p></li>
+     <li data-card><h4>In short</h4><ul class="recap"><li>Much of what we call hunger is habit, emotion, or environment.</li><li>The medication quiets true hunger, so the other reasons stand out.</li><li>Naming the real reason is the first step to changing the pattern.</li></ul></li>
+     <li data-card><h4>Your turn</h4><p id="olq">Think of the last time you ate when your body was not really hungry. What were you actually feeling?</p><textarea rows="3" aria-labelledby="olq" autocomplete="off" placeholder="Write a sentence or two, just for you."></textarea><p class="hint">Nothing you choose or write here is saved or sent.</p></li>
+    </ol></details>
+  </div>
+  <p>If lunch keeps getting squeezed out, use Olina to plan a lunch you can pack tomorrow. Then see how you feel at three.</p>
  </div>
- <figure class="screens">
-  <img loading="lazy" src="img/olina-food-log.webp" width="760" height="1164" alt="Olina’s food log with a daily protein goal, calories, and a button to photograph a meal">
-  <img class="two2" loading="lazy" src="img/olina-trend-700.webp" width="700" height="543" alt="Olina’s skeletal muscle trend across three body composition scans">
-  <figcaption>Shown with a demo account.</figcaption>
- </figure>
+ <figure class="stage"><img loading="lazy" src="img/olina-lesson.webp" width="760" height="1290" alt="An Olina lesson asking when food calls to you most, with “Three in the afternoon” selected">
+  <figcaption>Shown with a demo account.</figcaption></figure>
+ <div class="rows">
+   <details class="olr" name="olina-screens"><summary>Log a meal with a photo</summary><div><p>Eating out? When your food arrives, snap a photo of your plate. Olina estimates the calories and protein in your meal. Review the estimates before you log it.</p>
+    <figure><img loading="lazy" src="img/olina-meals.webp" width="760" height="1290" alt="Olina’s food log with protein, calories, a button to photograph a meal, and two logged meals"><figcaption>Shown with a demo account.</figcaption></figure>
+    <p><a class="olback" href="#olina-lesson">Back to the lesson</a></p></div></details>
+   <details class="olr" name="olina-screens"><summary>Plan a workout</summary><div><p>Have 15 minutes and a pair of dumbbells? Get a strength workout tailored to your experience, equipment, and time.</p>
+    <figure><img loading="lazy" src="img/olina-workout.webp" width="760" height="1290" alt="A dumbbell workout in Olina with a bench press, a band-assisted pull-up, and a one-arm row, each with sets, reps, and rest"><figcaption>Shown with a demo account.</figcaption></figure>
+    <p><a class="olback" href="#olina-lesson">Back to the lesson</a></p></div></details>
+   <details class="olr" name="olina-screens"><summary>See what’s changing</summary><div><p>Track your weight, muscle mass, body fat, and lab results together. Bring your trends and questions to your next visit.</p>
+    <figure><img loading="lazy" src="img/olina-progress.webp" width="760" height="1290" alt="Olina’s progress screen with a weight trend and links to body composition and lab results"><figcaption>Shown with a demo account.</figcaption></figure>
+    <p><a class="olback" href="#olina-lesson">Back to the lesson</a></p></div></details>
+   <details class="olr" name="olina-screens"><summary>Keep track of treatment</summary><div><p>Set dose reminders and see how your side effects line up with injection days.</p>
+    <figure><img loading="lazy" src="img/olina-treatment.webp" width="760" height="1290" alt="Olina’s medication screen with the next dose date, injection site rotation, and side effects charted against dose days"><figcaption>Shown with a demo account.</figcaption></figure>
+    <p><a class="olback" href="#olina-lesson">Back to the lesson</a></p></div></details>
+  <p class="incl29"><em>Olina Premium is included with both memberships on iPhone and Android.</em></p>
+ </div>
 </div></section>
 
 <section class="also coal" aria-labelledby="alsoT"><div class="wrap">
@@ -1097,7 +1165,7 @@ margin: 0rem !important;
   <details><summary>Will I be prescribed medication?</summary><div><p>Only if it’s medically appropriate. Your clinician will consider your history and goals, then talk with you about <a href="https://www.magnoliafunctionalwellness.com/services/semaglutide">compounded semaglutide</a>, <a href="https://www.magnoliafunctionalwellness.com/services/tirzepatide">compounded tirzepatide</a>, or a different approach. We can’t promise a prescription or a dose on the day you visit. Compounded medications are not <span style="white-space:nowrap">FDA-approved.</span></p></div></details>
   <details><summary>How is a compounded GLP-1 different from an FDA-approved one?</summary><div><p>Compounded semaglutide and compounded tirzepatide are not <span style="white-space:nowrap">FDA-approved.</span> The FDA doesn’t review compounded medications for safety, effectiveness, or quality before they’re sold. FDA-approved medications, such as Wegovy and Zepbound, go through that review.</p><p>A compounded medication may be considered when an approved one doesn’t meet a patient’s medical needs. Your clinician will talk through both with you, and there’s no automatic prescription for either. <a href="https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss" target="_blank" rel="noopener">Read the FDA’s guidance.</a></p></div></details>
   <details><summary>How much does Project 180 cost?</summary><div><p>Project 180 at Magnolia Functional Wellness in Southlake costs $249 a month for compounded semaglutide or $349 a month for compounded tirzepatide. Your price stays the same as your dose changes on the same plan.</p><p>Both plans include your prescribed medication, monthly in-person visits and body composition scans, baseline and six-month labs, side-effect support, maintenance planning, Olina Premium, one full-body red light session each month, and a monthly Lipo-B injection when clinically appropriate.</p><p>Medication is prescribed only when medically appropriate. Compounded medications are not <span style="white-space:nowrap">FDA-approved.</span></p></div></details>
-  <details><summary>I’ve lost weight before and gained it back. What’s different here?</summary><div><p>We plan for it. Regaining weight is common, because the body pushes back after weight loss. Your monthly visits and scans help us catch a change early, and maintenance planning is part of your membership from the start. For many people, staying on medication is part of keeping weight off.</p></div></details>
+  <details><summary>I’ve lost weight before and gained it back. What’s different here?</summary><div><p>We plan for it. Regaining weight is common, because the body pushes back after weight loss. Your monthly visits and scans help us catch a change early, and maintenance planning is part of your membership from the start. Between visits, Olina’s short lessons help you recognize eating patterns and practice changes you can use in everyday life. For many people, staying on medication is part of keeping weight off.</p></div></details>
   <details><summary>What if I have side effects?</summary><div><p>Call us. You don’t have to wait for your next visit. Nausea, constipation, and diarrhea are the most common side effects with these medications, especially as the dose goes up. Your clinician can slow the increases, change your dose, or talk through other options with you. If you have severe or lasting stomach pain, trouble breathing, or swelling of your face or throat, get emergency care right away.</p></div></details>
   <details><summary>Will I pay more in month four or if my dose increases?</summary><div><p>No. Project 180 stays at $249 a month for compounded semaglutide or $349 a month for compounded tirzepatide for as long as you stay on that plan. A dose change within your plan does not change your rate. If you switch medications, the other plan’s price applies. <a href="#pricing">See pricing.</a></p></div></details>
   <details><summary>What would three or six months cost?</summary><div><p>Three monthly payments on the same plan total $747 with compounded semaglutide or $1,047 with compounded tirzepatide. Six total $1,494 or $2,094. You pay one month at a time, with nothing to prepay.</p></div></details>
@@ -1144,6 +1212,22 @@ margin: 0rem !important;
  const ask=()=>{q=q||requestAnimationFrame(paint)};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);paint();
  $('[data-chatwrap]').hidden=false;
  $('.pick').hidden=false;const show=k=>{document.querySelectorAll('#p180 [data-state]').forEach(t=>t.hidden=t.dataset.state!==k);document.querySelectorAll('.pick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pick===k))};show('s');$('.pick').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.pick)};
+ // Olina: sample lesson and app screens. Answers live only in this page's memory; nothing is stored, tracked, or sent.
+ {const sec=$('#olina'),box=$('#olina-lesson'),lesson=box.querySelector('details'),deck=box.querySelector('.deck'),cards=[...deck.children],st=sec.querySelector('.stage img'),first={src:st.getAttribute('src'),alt:st.alt},rows=[...sec.querySelectorAll('.olr')];
+ const wide=matchMedia('(min-width:641px)');sec.classList.add('js');deck.classList.add('on');deck.setAttribute('role','list');let i=0;
+ const nav=document.createElement('div');nav.className='dnav';nav.innerHTML='<button type="button" class="pv">Previous</button><button type="button" class="nx">Continue</button><span aria-live="polite"></span>';deck.after(nav);
+ const pv=nav.querySelector('.pv'),nx=nav.querySelector('.nx'),n=nav.querySelector('span');
+ const fin=document.createElement('li');fin.innerHTML='<h4>Lesson complete</h4><p>Telling real hunger from habit and emotion</p>';deck.append(fin);cards.push(fin);
+ const need=c=>c.querySelector('[data-answer]')&&!c.querySelector('[aria-pressed=true]');
+ const draw=f=>{cards.forEach((c,k)=>c.hidden=k!==i);const last=i===cards.length-1;pv.hidden=!i;nx.textContent=last?'Start over':i===cards.length-2?'Finish':'Continue';nx.disabled=!!need(cards[i]);n.textContent=last?'':(i+1)+' of '+(cards.length-1);if(f){const h=cards[i].querySelector('h4,p');h.tabIndex=-1;h.focus({preventScroll:true})}};
+ const reset=()=>{i=0;deck.querySelectorAll('.opts button').forEach(b=>{b.disabled=false;b.className='';b.removeAttribute('data-multi-on');b.setAttribute('aria-pressed','false')});deck.querySelectorAll('.fb').forEach(p=>p.textContent='');deck.querySelector('textarea').value=''};
+ deck.querySelectorAll('.opts').forEach(u=>{const fb=u.nextElementSibling,msg=fb.textContent,ans=u.dataset.answer;[...u.children].forEach((li,k)=>{const b=document.createElement('button');b.type='button';b.textContent=li.textContent;b.setAttribute('aria-pressed','false');li.replaceChildren(b);
+  b.onclick=()=>{if(ans!==undefined){if(need(u.parentNode)===false)return;[...u.querySelectorAll('button')].forEach((x,j)=>{x.setAttribute('aria-pressed',j===k);if(j==ans)x.className='right';else if(j===k)x.className='wrong'});fb.textContent=msg}
+   else{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);b.toggleAttribute('data-multi-on',on);fb.textContent=u.querySelector('[aria-pressed=true]')?msg:''}nx.disabled=!!need(cards[i])}})});
+ pv.onclick=()=>{i--;draw(1)};nx.onclick=()=>{if(i===cards.length-1)reset();else i++;draw(1)};reset();draw();
+ box.addEventListener('click',e=>e.stopPropagation());
+ const stage=()=>{const r=wide.matches&&rows.find(d=>d.open),m=r?r.querySelector('img'):null,src=m?m.getAttribute('src'):first.src;if(st.getAttribute('src')!==src){st.src=src;st.alt=m?m.alt:first.alt}};
+ rows.forEach(d=>{d.addEventListener('toggle',stage);d.querySelector('.olback').addEventListener('click',e=>{d.open=false;if(wide.matches){e.preventDefault();e.stopPropagation();lesson.querySelector('summary').focus({preventScroll:true})}})});wide.addEventListener('change',stage)}
  $('[data-chat]').onclick=()=>{$('[data-chatnote]').textContent='On the live page, this opens our chat.'};
 }</script>
 </body>
